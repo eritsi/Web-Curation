@@ -1,64 +1,35 @@
 {
-  "generated_at": "2026-11-30T14:15:35",
+  "generated_at": "2026-12-01T22:09:38",
   "sites": [
     {
       "name": "Global Base (Renocolle)",
       "description": "リノベーション済み中古マンション（〜9000万・50〜80㎡）",
       "url": "https://www.globalbase.jp/renocolle/obje/tab.php?tg2=other&madori=&moyori=&price_low=&price_high=9000&senyu_area_low=50&senyu_area_high=80",
       "extract": "globalbase",
-      "status": "unchanged",
-      "checked_at": "2026-11-30T14:15:35",
-      "new_listings": [],
+      "status": "changed",
+      "checked_at": "2026-12-01T22:09:38",
+      "new_listings": [
+        {
+          "id": "5509",
+          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5509",
+          "name": "ライオンズステージ下高井戸",
+          "price": "8,990万円価格改定",
+          "area": "75.52㎡",
+          "madori": "3LDK+2WIC",
+          "traffic": "京王線『上北沢』駅徒歩8分",
+          "location": "東京都杉並区下高井戸4-31-7"
+        }
+      ],
       "all_listings": [
         {
-          "id": "5581",
-          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5581",
-          "name": "シティコープ清新16号棟",
-          "price": "6,180万円",
-          "area": "76.18㎡",
-          "madori": "3LDK+WIC",
-          "traffic": "東京メトロ東西線『西葛西』駅徒歩10分",
-          "location": "東京都江戸川区清新町1-4-16"
-        },
-        {
-          "id": "5572",
-          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5572",
-          "name": "成増グリーンハイツ",
-          "price": "5,790万円価格改定",
-          "area": "64.72㎡",
-          "madori": "2LDK+WIC",
-          "traffic": "東京メトロ有楽町線・東京メトロ副都心線『地下鉄成増』駅徒歩1分",
-          "location": "東京都板橋区成増1-14-9"
-        },
-        {
-          "id": "5560",
-          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5560",
-          "name": "クレストフォルム横浜関内",
-          "price": "6,780万円",
-          "area": "65.97㎡",
-          "madori": "2SLDK+WIC",
-          "traffic": "JR京浜東北線・JR根岸線『関内』駅徒歩5分",
-          "location": "神奈川県横浜市中区扇町2-6-1"
-        },
-        {
-          "id": "5439",
-          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5439",
-          "name": "パークハイム桜新町",
-          "price": "5,990万円",
-          "area": "54.08㎡",
-          "madori": "2LDK+WIC",
-          "traffic": "東急田園都市線『桜新町』駅徒歩12分",
-          "location": "東京都世田谷区弦巻2-23-15"
-        },
-        {
-          "id": "5583",
-          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5583",
-          "name": "アルス東陽町",
-          "price": "8,990万円",
-          "area": "57.02㎡",
-          "madori": "2LDK+TR",
-          "traffic": "東京メトロ東西線『東陽町』駅徒歩6分",
-          "location": "東京都江東区東陽1-30-8"
+          "id": "5509",
+          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5509",
+          "name": "ライオンズステージ下高井戸",
+          "price": "8,990万円価格改定",
+          "area": "75.52㎡",
+          "madori": "3LDK+2WIC",
+          "traffic": "京王線『上北沢』駅徒歩8分",
+          "location": "東京都杉並区下高井戸4-31-7"
         },
         {
           "id": "5582",
@@ -71,54 +42,44 @@
           "location": "東京都杉並区成田東2-37-13"
         },
         {
-          "id": "5592",
-          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5592",
-          "name": "パークホームズ志木ステーションファースト",
-          "price": "7,290万円",
-          "area": "70.44㎡",
-          "madori": "3LDK+WIC",
-          "traffic": "東武東上線『志木』駅徒歩2分",
-          "location": "埼玉県志木市本町5-17-5"
+          "id": "5553",
+          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5553",
+          "name": "パルミナード大倉山",
+          "price": "6,980万円",
+          "area": "75.49㎡",
+          "madori": "3LDK",
+          "traffic": "東急東横線『大倉山』駅徒歩7分",
+          "location": "神奈川県横浜市港北区大豆戸町86-1"
         },
         {
-          "id": "5499",
-          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5499",
-          "name": "美しが丘ハイム",
-          "price": "7,690万円価格改定",
-          "area": "61.58㎡",
-          "madori": "2LDK",
-          "traffic": "東急田園都市線『たまプラーザ』駅徒歩8分",
-          "location": "神奈川県横浜市青葉区美しが丘2-10-3"
+          "id": "5583",
+          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5583",
+          "name": "アルス東陽町",
+          "price": "8,990万円",
+          "area": "57.02㎡",
+          "madori": "2LDK+TR",
+          "traffic": "東京メトロ東西線『東陽町』駅徒歩6分",
+          "location": "東京都江東区東陽1-30-8"
         },
         {
-          "id": "5570",
-          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5570",
-          "name": "コスモ新小岩サウスビューコート",
-          "price": "6,180万円",
-          "area": "70.74㎡",
-          "madori": "3LDK+2WIC",
-          "traffic": "JR総武線・JR総武快速線『新小岩』駅徒歩13分",
-          "location": "東京都江戸川区松島3-25-18"
+          "id": "5606",
+          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5606",
+          "name": "エヴァーグリーン立石",
+          "price": "4,390万円",
+          "area": "55.78㎡",
+          "madori": "3LDK",
+          "traffic": "京成押上線『京成立石』駅徒歩6分",
+          "location": "東京都葛飾区東立石3-29-12"
         },
         {
-          "id": "5426",
-          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5426",
-          "name": "シャンノール金町",
-          "price": "5,490万円",
-          "area": "60.37㎡",
-          "madori": "2SLDK",
-          "traffic": "JR常磐緩行線『金町』駅徒歩4分",
-          "location": "東京都葛飾区金町5丁目26-11"
-        },
-        {
-          "id": "5571",
-          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5571",
-          "name": "日商岩井府中マンション",
-          "price": "4,780万円",
-          "area": "61.60㎡",
-          "madori": "2SLDK+SIC",
-          "traffic": "京王線『府中』駅徒歩10分",
-          "location": "東京都府中市緑町2-6-1"
+          "id": "5572",
+          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5572",
+          "name": "成増グリーンハイツ",
+          "price": "5,790万円価格改定",
+          "area": "64.72㎡",
+          "madori": "2LDK+WIC",
+          "traffic": "東京メトロ有楽町線・東京メトロ副都心線『地下鉄成増』駅徒歩1分",
+          "location": "東京都板橋区成増1-14-9"
         },
         {
           "id": "5574",
@@ -141,24 +102,114 @@
           "location": "東京都江東区亀戸3-47-17"
         },
         {
-          "id": "5606",
-          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5606",
-          "name": "エヴァーグリーン立石",
-          "price": "4,390万円",
-          "area": "55.78㎡",
-          "madori": "3LDK",
-          "traffic": "京成押上線『京成立石』駅徒歩6分",
-          "location": "東京都葛飾区東立石3-29-12"
+          "id": "5581",
+          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5581",
+          "name": "シティコープ清新16号棟",
+          "price": "6,180万円",
+          "area": "76.18㎡",
+          "madori": "3LDK+WIC",
+          "traffic": "東京メトロ東西線『西葛西』駅徒歩10分",
+          "location": "東京都江戸川区清新町1-4-16"
+        },
+        {
+          "id": "5499",
+          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5499",
+          "name": "美しが丘ハイム",
+          "price": "7,690万円価格改定",
+          "area": "61.58㎡",
+          "madori": "2LDK",
+          "traffic": "東急田園都市線『たまプラーザ』駅徒歩8分",
+          "location": "神奈川県横浜市青葉区美しが丘2-10-3"
+        },
+        {
+          "id": "5570",
+          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5570",
+          "name": "コスモ新小岩サウスビューコート",
+          "price": "6,180万円",
+          "area": "70.74㎡",
+          "madori": "3LDK+2WIC",
+          "traffic": "JR総武線・JR総武快速線『新小岩』駅徒歩13分",
+          "location": "東京都江戸川区松島3-25-18"
+        },
+        {
+          "id": "5571",
+          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5571",
+          "name": "日商岩井府中マンション",
+          "price": "4,780万円",
+          "area": "61.60㎡",
+          "madori": "2SLDK+SIC",
+          "traffic": "京王線『府中』駅徒歩10分",
+          "location": "東京都府中市緑町2-6-1"
+        },
+        {
+          "id": "5426",
+          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5426",
+          "name": "シャンノール金町",
+          "price": "5,490万円",
+          "area": "60.37㎡",
+          "madori": "2SLDK",
+          "traffic": "JR常磐緩行線『金町』駅徒歩4分",
+          "location": "東京都葛飾区金町5丁目26-11"
+        },
+        {
+          "id": "5439",
+          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5439",
+          "name": "パークハイム桜新町",
+          "price": "5,990万円",
+          "area": "54.08㎡",
+          "madori": "2LDK+WIC",
+          "traffic": "東急田園都市線『桜新町』駅徒歩12分",
+          "location": "東京都世田谷区弦巻2-23-15"
         },
         {
           "id": "5477",
           "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5477",
           "name": "ヴェルビュ大崎百反通り",
-          "price": "8,990万円",
+          "price": "7,990万円価格改定",
           "area": "55.04㎡",
           "madori": "2LDK+WIC",
           "traffic": "JR山手線・JR埼京線・りんかい線『大崎』駅徒歩8分",
           "location": "東京都品川区西品川3-3-1"
+        },
+        {
+          "id": "5557",
+          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5557",
+          "name": "クレアホームズ和光丸山台",
+          "price": "6,890万円価格改定",
+          "area": "66.40㎡",
+          "madori": "3LDK+WIC",
+          "traffic": "東京メトロ有楽町線・東京メトロ副都心線・東武東上線『和光市』駅徒歩10分",
+          "location": "埼玉県和光市丸山台2-11-20"
+        },
+        {
+          "id": "5502",
+          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5502",
+          "name": "プラウド海老名",
+          "price": "6,490万円価格改定",
+          "area": "71.80㎡",
+          "madori": "3LDK+2WIC",
+          "traffic": "相鉄線・小田急線『海老名』駅徒歩8分",
+          "location": "神奈川県海老名市中央1-19-13"
+        },
+        {
+          "id": "5560",
+          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5560",
+          "name": "クレストフォルム横浜関内",
+          "price": "6,780万円",
+          "area": "65.97㎡",
+          "madori": "2SLDK+WIC",
+          "traffic": "JR京浜東北線・JR根岸線『関内』駅徒歩5分",
+          "location": "神奈川県横浜市中区扇町2-6-1"
+        },
+        {
+          "id": "5592",
+          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5592",
+          "name": "パークホームズ志木ステーションファースト",
+          "price": "7,290万円",
+          "area": "70.44㎡",
+          "madori": "3LDK+WIC",
+          "traffic": "東武東上線『志木』駅徒歩2分",
+          "location": "埼玉県志木市本町5-17-5"
         },
         {
           "id": "5518",
@@ -169,36 +220,6 @@
           "madori": "3LDK+WIC",
           "traffic": "JR中央線・JR中央総武線・京王井の頭『吉祥寺』駅徒歩19分",
           "location": "東京都練馬区立野町7-12"
-        },
-        {
-          "id": "5502",
-          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5502",
-          "name": "プラウド海老名",
-          "price": "6,690万円",
-          "area": "71.80㎡",
-          "madori": "3LDK+2WIC",
-          "traffic": "相鉄線・小田急線『海老名』駅徒歩8分",
-          "location": "神奈川県海老名市中央1-19-13"
-        },
-        {
-          "id": "5553",
-          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5553",
-          "name": "パルミナード大倉山",
-          "price": "6,980万円",
-          "area": "75.49㎡",
-          "madori": "3LDK",
-          "traffic": "東急東横線『大倉山』駅徒歩7分",
-          "location": "神奈川県横浜市港北区大豆戸町86-1"
-        },
-        {
-          "id": "5557",
-          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5557",
-          "name": "クレアホームズ和光丸山台",
-          "price": "6,990万円",
-          "area": "66.40㎡",
-          "madori": "3LDK+WIC",
-          "traffic": "東京メトロ有楽町線・東京メトロ副都心線・東武東上線『和光市』駅徒歩10分",
-          "location": "埼玉県和光市丸山台2-11-20"
         },
         {
           "id": "5544",
@@ -222,25 +243,26 @@
         }
       ],
       "ids": [
-        "5581",
-        "5572",
-        "5560",
-        "5439",
-        "5583",
+        "5509",
         "5582",
-        "5592",
-        "5499",
-        "5570",
-        "5426",
-        "5571",
+        "5553",
+        "5583",
+        "5606",
+        "5572",
         "5574",
         "5576",
-        "5606",
+        "5581",
+        "5499",
+        "5570",
+        "5571",
+        "5426",
+        "5439",
         "5477",
-        "5518",
-        "5502",
-        "5553",
         "5557",
+        "5502",
+        "5560",
+        "5592",
+        "5518",
         "5544",
         "5497"
       ]
@@ -251,7 +273,7 @@
       "url": "https://www.meiwajisyo.co.jp/chukai/buy/sch/renovation_list.php",
       "extract": "meiwa",
       "status": "unchanged",
-      "checked_at": "2026-11-30T14:15:35",
+      "checked_at": "2026-12-01T22:09:38",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -261,10 +283,51 @@
       "description": "リノベ中古マンション（東京・神奈川・〜9000万・50㎡以上）",
       "url": "https://cowcamo.jp/update",
       "extract": "cowcamo",
-      "status": "unchanged",
-      "checked_at": "2026-11-30T14:15:35",
-      "new_listings": [],
+      "status": "changed",
+      "checked_at": "2026-12-01T22:09:38",
+      "new_listings": [
+        {
+          "id": "yC4dBR5tqJQ",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E5%93%81%E5%B7%9D%E5%8C%BA/%E3%83%8F%E3%82%B7%E3%82%B4%E5%95%86%E5%BA%97%E8%A1%97%E3%81%AE%E3%82%B9%E3%82%B9%E3%83%A1",
+          "name": "ハシゴ商店街のススメ",
+          "price": "7,980万円",
+          "area": "70.20㎡",
+          "madori": "2LDK+DEN",
+          "traffic": "武蔵小山駅徒歩7分",
+          "location": "品川区荏原"
+        },
+        {
+          "id": "zJ9bGmi1Ym8",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E6%B1%9F%E6%9D%B1%E5%8C%BA/%E6%9A%AE%E3%82%89%E3%81%97%E3%81%AE%E3%83%94%E3%83%BC%E3%82%B9",
+          "name": "暮らしのピース",
+          "price": "4,690万円",
+          "area": "59.08㎡",
+          "madori": "3LDK",
+          "traffic": "西大島駅徒歩12分",
+          "location": "江東区北砂"
+        }
+      ],
       "all_listings": [
+        {
+          "id": "yC4dBR5tqJQ",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E5%93%81%E5%B7%9D%E5%8C%BA/%E3%83%8F%E3%82%B7%E3%82%B4%E5%95%86%E5%BA%97%E8%A1%97%E3%81%AE%E3%82%B9%E3%82%B9%E3%83%A1",
+          "name": "ハシゴ商店街のススメ",
+          "price": "7,980万円",
+          "area": "70.20㎡",
+          "madori": "2LDK+DEN",
+          "traffic": "武蔵小山駅徒歩7分",
+          "location": "品川区荏原"
+        },
+        {
+          "id": "zJ9bGmi1Ym8",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E6%B1%9F%E6%9D%B1%E5%8C%BA/%E6%9A%AE%E3%82%89%E3%81%97%E3%81%AE%E3%83%94%E3%83%BC%E3%82%B9",
+          "name": "暮らしのピース",
+          "price": "4,690万円",
+          "area": "59.08㎡",
+          "madori": "3LDK",
+          "traffic": "西大島駅徒歩12分",
+          "location": "江東区北砂"
+        },
         {
           "id": "mLsHow2Nkhc",
           "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E7%B7%B4%E9%A6%AC%E5%8C%BA/4%E3%81%A4%E3%81%AE%E7%A8%AE%E3%81%8C%E8%8A%BD%E5%90%B9%E3%81%8F%E3%81%93%E3%82%8D",
@@ -337,6 +400,8 @@
         }
       ],
       "ids": [
+        "yC4dBR5tqJQ",
+        "zJ9bGmi1Ym8",
         "mLsHow2Nkhc",
         "tMUJi7EMb0M",
         "sfrZnZVo38Q",
@@ -351,10 +416,31 @@
       "description": "東京・神奈川 売買物件（〜9000万・50㎡以上）",
       "url": "https://www.realtokyoestate.co.jp/estate_search.php?mode=key&type%5B%5D=2&building_area_from=50",
       "extract": "rte",
-      "status": "unchanged",
-      "checked_at": "2026-11-30T14:15:35",
-      "new_listings": [],
+      "status": "changed",
+      "checked_at": "2026-12-01T22:09:38",
+      "new_listings": [
+        {
+          "id": "28182",
+          "url": "https://www.realtokyoestate.co.jp/estate.php?n=28182",
+          "name": "見渡したくなる飾り部屋",
+          "price": "3,680万円（税込）",
+          "area": "50.67㎡",
+          "madori": "",
+          "traffic": "西武新宿線「武蔵関」駅 徒歩10分",
+          "location": "練馬区関町南"
+        }
+      ],
       "all_listings": [
+        {
+          "id": "28182",
+          "url": "https://www.realtokyoestate.co.jp/estate.php?n=28182",
+          "name": "見渡したくなる飾り部屋",
+          "price": "3,680万円（税込）",
+          "area": "50.67㎡",
+          "madori": "",
+          "traffic": "西武新宿線「武蔵関」駅 徒歩10分",
+          "location": "練馬区関町南"
+        },
         {
           "id": "28063",
           "url": "https://www.realtokyoestate.co.jp/estate.php?n=28063",
@@ -427,6 +513,7 @@
         }
       ],
       "ids": [
+        "28182",
         "28063",
         "27674",
         "28006",
@@ -442,7 +529,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sa_yokohama/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-11-30T14:15:35",
+      "checked_at": "2026-12-01T22:09:38",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -452,9 +539,20 @@
       "description": "鶴巻温泉駅徒歩5分以内（〜9000万・50㎡以上）",
       "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
-      "status": "unchanged",
-      "checked_at": "2026-11-30T14:15:35",
-      "new_listings": [],
+      "status": "changed",
+      "checked_at": "2026-12-01T22:09:38",
+      "new_listings": [
+        {
+          "id": "22310566",
+          "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/nc_22310566/",
+          "name": "ライオンズマンション鶴巻温泉",
+          "price": "1500万円",
+          "area": "72.37m2",
+          "madori": "3DK",
+          "traffic": "小田急小田原線「鶴巻温泉」徒歩1分",
+          "location": "神奈川県秦野市鶴巻北２"
+        }
+      ],
       "all_listings": [
         {
           "id": "21321790",
@@ -487,6 +585,16 @@
           "location": "神奈川県秦野市鶴巻北１"
         },
         {
+          "id": "22310566",
+          "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/nc_22310566/",
+          "name": "ライオンズマンション鶴巻温泉",
+          "price": "1500万円",
+          "area": "72.37m2",
+          "madori": "3DK",
+          "traffic": "小田急小田原線「鶴巻温泉」徒歩1分",
+          "location": "神奈川県秦野市鶴巻北２"
+        },
+        {
           "id": "21279975",
           "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/nc_21279975/",
           "name": "ベルヴィル鶴巻",
@@ -511,6 +619,7 @@
         "21321790",
         "20727433",
         "21298949",
+        "22310566",
         "21279975",
         "21751654"
       ]
