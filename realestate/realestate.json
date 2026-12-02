@@ -1,25 +1,14 @@
 {
-  "generated_at": "2026-12-01T22:09:38",
+  "generated_at": "2026-12-03T04:16:24",
   "sites": [
     {
       "name": "Global Base (Renocolle)",
       "description": "リノベーション済み中古マンション（〜9000万・50〜80㎡）",
       "url": "https://www.globalbase.jp/renocolle/obje/tab.php?tg2=other&madori=&moyori=&price_low=&price_high=9000&senyu_area_low=50&senyu_area_high=80",
       "extract": "globalbase",
-      "status": "changed",
-      "checked_at": "2026-12-01T22:09:38",
-      "new_listings": [
-        {
-          "id": "5509",
-          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5509",
-          "name": "ライオンズステージ下高井戸",
-          "price": "8,990万円価格改定",
-          "area": "75.52㎡",
-          "madori": "3LDK+2WIC",
-          "traffic": "京王線『上北沢』駅徒歩8分",
-          "location": "東京都杉並区下高井戸4-31-7"
-        }
-      ],
+      "status": "unchanged",
+      "checked_at": "2026-12-03T04:16:24",
+      "new_listings": [],
       "all_listings": [
         {
           "id": "5509",
@@ -115,7 +104,7 @@
           "id": "5499",
           "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5499",
           "name": "美しが丘ハイム",
-          "price": "7,690万円価格改定",
+          "price": "7,690万円",
           "area": "61.58㎡",
           "madori": "2LDK",
           "traffic": "東急田園都市線『たまプラーザ』駅徒歩8分",
@@ -273,7 +262,7 @@
       "url": "https://www.meiwajisyo.co.jp/chukai/buy/sch/renovation_list.php",
       "extract": "meiwa",
       "status": "unchanged",
-      "checked_at": "2026-12-01T22:09:38",
+      "checked_at": "2026-12-03T04:16:24",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -284,30 +273,30 @@
       "url": "https://cowcamo.jp/update",
       "extract": "cowcamo",
       "status": "changed",
-      "checked_at": "2026-12-01T22:09:38",
+      "checked_at": "2026-12-03T04:16:24",
       "new_listings": [
         {
-          "id": "yC4dBR5tqJQ",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E5%93%81%E5%B7%9D%E5%8C%BA/%E3%83%8F%E3%82%B7%E3%82%B4%E5%95%86%E5%BA%97%E8%A1%97%E3%81%AE%E3%82%B9%E3%82%B9%E3%83%A1",
-          "name": "ハシゴ商店街のススメ",
-          "price": "7,980万円",
-          "area": "70.20㎡",
-          "madori": "2LDK+DEN",
-          "traffic": "武蔵小山駅徒歩7分",
-          "location": "品川区荏原"
-        },
-        {
-          "id": "zJ9bGmi1Ym8",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E6%B1%9F%E6%9D%B1%E5%8C%BA/%E6%9A%AE%E3%82%89%E3%81%97%E3%81%AE%E3%83%94%E3%83%BC%E3%82%B9",
-          "name": "暮らしのピース",
-          "price": "4,690万円",
-          "area": "59.08㎡",
+          "id": "0ke5MYkW3nI",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E6%B1%9F%E6%9D%B1%E5%8C%BA/%E3%82%82%E3%81%86%E3%81%B2%E3%81%A8%E9%83%A8%E5%B1%8B%E3%81%AF%E7%A9%BA%E3%81%AE%E4%B8%8B",
+          "name": "もうひと部屋は空の下",
+          "price": "5,480万円",
+          "area": "62.10㎡",
           "madori": "3LDK",
-          "traffic": "西大島駅徒歩12分",
-          "location": "江東区北砂"
+          "traffic": "大島駅徒歩9分",
+          "location": "江東区大島"
         }
       ],
       "all_listings": [
+        {
+          "id": "0ke5MYkW3nI",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E6%B1%9F%E6%9D%B1%E5%8C%BA/%E3%82%82%E3%81%86%E3%81%B2%E3%81%A8%E9%83%A8%E5%B1%8B%E3%81%AF%E7%A9%BA%E3%81%AE%E4%B8%8B",
+          "name": "もうひと部屋は空の下",
+          "price": "5,480万円",
+          "area": "62.10㎡",
+          "madori": "3LDK",
+          "traffic": "大島駅徒歩9分",
+          "location": "江東区大島"
+        },
         {
           "id": "yC4dBR5tqJQ",
           "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E5%93%81%E5%B7%9D%E5%8C%BA/%E3%83%8F%E3%82%B7%E3%82%B4%E5%95%86%E5%BA%97%E8%A1%97%E3%81%AE%E3%82%B9%E3%82%B9%E3%83%A1",
@@ -400,6 +389,7 @@
         }
       ],
       "ids": [
+        "0ke5MYkW3nI",
         "yC4dBR5tqJQ",
         "zJ9bGmi1Ym8",
         "mLsHow2Nkhc",
@@ -416,20 +406,9 @@
       "description": "東京・神奈川 売買物件（〜9000万・50㎡以上）",
       "url": "https://www.realtokyoestate.co.jp/estate_search.php?mode=key&type%5B%5D=2&building_area_from=50",
       "extract": "rte",
-      "status": "changed",
-      "checked_at": "2026-12-01T22:09:38",
-      "new_listings": [
-        {
-          "id": "28182",
-          "url": "https://www.realtokyoestate.co.jp/estate.php?n=28182",
-          "name": "見渡したくなる飾り部屋",
-          "price": "3,680万円（税込）",
-          "area": "50.67㎡",
-          "madori": "",
-          "traffic": "西武新宿線「武蔵関」駅 徒歩10分",
-          "location": "練馬区関町南"
-        }
-      ],
+      "status": "unchanged",
+      "checked_at": "2026-12-03T04:16:24",
+      "new_listings": [],
       "all_listings": [
         {
           "id": "28182",
@@ -529,7 +508,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sa_yokohama/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-01T22:09:38",
+      "checked_at": "2026-12-03T04:16:24",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -540,16 +519,16 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "changed",
-      "checked_at": "2026-12-01T22:09:38",
+      "checked_at": "2026-12-03T04:16:24",
       "new_listings": [
         {
-          "id": "22310566",
-          "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/nc_22310566/",
-          "name": "ライオンズマンション鶴巻温泉",
-          "price": "1500万円",
-          "area": "72.37m2",
-          "madori": "3DK",
-          "traffic": "小田急小田原線「鶴巻温泉」徒歩1分",
+          "id": "22312986",
+          "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/nc_22312986/",
+          "name": "レクセルマンション鶴巻温泉",
+          "price": "2780万円",
+          "area": "82.8m2",
+          "madori": "3LDK",
+          "traffic": "小田急小田原線「鶴巻温泉」徒歩4分",
           "location": "神奈川県秦野市鶴巻北２"
         }
       ],
@@ -562,6 +541,16 @@
           "area": "85.66m2",
           "madori": "3LDK",
           "traffic": "小田急小田原線「鶴巻温泉」徒歩5分",
+          "location": "神奈川県秦野市鶴巻北２"
+        },
+        {
+          "id": "22312986",
+          "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/nc_22312986/",
+          "name": "レクセルマンション鶴巻温泉",
+          "price": "2780万円",
+          "area": "82.8m2",
+          "madori": "3LDK",
+          "traffic": "小田急小田原線「鶴巻温泉」徒歩4分",
           "location": "神奈川県秦野市鶴巻北２"
         },
         {
@@ -617,6 +606,7 @@
       ],
       "ids": [
         "21321790",
+        "22312986",
         "20727433",
         "21298949",
         "22310566",
