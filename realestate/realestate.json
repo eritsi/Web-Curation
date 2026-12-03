@@ -1,15 +1,36 @@
 {
-  "generated_at": "2026-12-03T04:16:24",
+  "generated_at": "2026-12-04T07:54:51",
   "sites": [
     {
       "name": "Global Base (Renocolle)",
       "description": "リノベーション済み中古マンション（〜9000万・50〜80㎡）",
       "url": "https://www.globalbase.jp/renocolle/obje/tab.php?tg2=other&madori=&moyori=&price_low=&price_high=9000&senyu_area_low=50&senyu_area_high=80",
       "extract": "globalbase",
-      "status": "unchanged",
-      "checked_at": "2026-12-03T04:16:24",
-      "new_listings": [],
+      "status": "changed",
+      "checked_at": "2026-12-04T07:54:51",
+      "new_listings": [
+        {
+          "id": "5484",
+          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5484",
+          "name": "光が丘パークタウン大通り南7号棟",
+          "price": "7,980万円",
+          "area": "77.47㎡",
+          "madori": "3LDK+2WIC",
+          "traffic": "都営大江戸線『光が丘』駅徒歩6分",
+          "location": "東京都練馬区光が丘7-3-7"
+        }
+      ],
       "all_listings": [
+        {
+          "id": "5484",
+          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5484",
+          "name": "光が丘パークタウン大通り南7号棟",
+          "price": "7,980万円",
+          "area": "77.47㎡",
+          "madori": "3LDK+2WIC",
+          "traffic": "都営大江戸線『光が丘』駅徒歩6分",
+          "location": "東京都練馬区光が丘7-3-7"
+        },
         {
           "id": "5509",
           "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5509",
@@ -232,6 +253,7 @@
         }
       ],
       "ids": [
+        "5484",
         "5509",
         "5582",
         "5553",
@@ -262,7 +284,7 @@
       "url": "https://www.meiwajisyo.co.jp/chukai/buy/sch/renovation_list.php",
       "extract": "meiwa",
       "status": "unchanged",
-      "checked_at": "2026-12-03T04:16:24",
+      "checked_at": "2026-12-04T07:54:51",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -273,20 +295,50 @@
       "url": "https://cowcamo.jp/update",
       "extract": "cowcamo",
       "status": "changed",
-      "checked_at": "2026-12-03T04:16:24",
+      "checked_at": "2026-12-04T07:54:51",
       "new_listings": [
         {
-          "id": "0ke5MYkW3nI",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E6%B1%9F%E6%9D%B1%E5%8C%BA/%E3%82%82%E3%81%86%E3%81%B2%E3%81%A8%E9%83%A8%E5%B1%8B%E3%81%AF%E7%A9%BA%E3%81%AE%E4%B8%8B",
-          "name": "もうひと部屋は空の下",
-          "price": "5,480万円",
-          "area": "62.10㎡",
+          "id": "FbMaRGeSIuw",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA/%E3%81%B2%E3%81%A3%E3%81%8B%E3%81%8B%E3%81%A3%E3%81%A6",
+          "name": "ひっかかって！",
+          "price": "6,980万円",
+          "area": "60.76㎡",
+          "madori": "2LDK",
+          "traffic": "梅ヶ丘駅徒歩13分",
+          "location": "世田谷区若林"
+        },
+        {
+          "id": "Pzl96kZgHwA",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E7%8B%9B%E6%B1%9F%E5%B8%82/%E3%81%BF%E3%81%A9%E3%82%8A%E3%81%AE%E3%81%AE%E3%81%B3%E3%81%97%E3%82%8D",
+          "name": "みどりののびしろ",
+          "price": "4,180万円",
+          "area": "68.12㎡",
           "madori": "3LDK",
-          "traffic": "大島駅徒歩9分",
-          "location": "江東区大島"
+          "traffic": "狛江駅徒歩10分",
+          "location": "狛江市中和泉"
         }
       ],
       "all_listings": [
+        {
+          "id": "FbMaRGeSIuw",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA/%E3%81%B2%E3%81%A3%E3%81%8B%E3%81%8B%E3%81%A3%E3%81%A6",
+          "name": "ひっかかって！",
+          "price": "6,980万円",
+          "area": "60.76㎡",
+          "madori": "2LDK",
+          "traffic": "梅ヶ丘駅徒歩13分",
+          "location": "世田谷区若林"
+        },
+        {
+          "id": "Pzl96kZgHwA",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E7%8B%9B%E6%B1%9F%E5%B8%82/%E3%81%BF%E3%81%A9%E3%82%8A%E3%81%AE%E3%81%AE%E3%81%B3%E3%81%97%E3%82%8D",
+          "name": "みどりののびしろ",
+          "price": "4,180万円",
+          "area": "68.12㎡",
+          "madori": "3LDK",
+          "traffic": "狛江駅徒歩10分",
+          "location": "狛江市中和泉"
+        },
         {
           "id": "0ke5MYkW3nI",
           "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E6%B1%9F%E6%9D%B1%E5%8C%BA/%E3%82%82%E3%81%86%E3%81%B2%E3%81%A8%E9%83%A8%E5%B1%8B%E3%81%AF%E7%A9%BA%E3%81%AE%E4%B8%8B",
@@ -389,6 +441,8 @@
         }
       ],
       "ids": [
+        "FbMaRGeSIuw",
+        "Pzl96kZgHwA",
         "0ke5MYkW3nI",
         "yC4dBR5tqJQ",
         "zJ9bGmi1Ym8",
@@ -407,7 +461,7 @@
       "url": "https://www.realtokyoestate.co.jp/estate_search.php?mode=key&type%5B%5D=2&building_area_from=50",
       "extract": "rte",
       "status": "unchanged",
-      "checked_at": "2026-12-03T04:16:24",
+      "checked_at": "2026-12-04T07:54:51",
       "new_listings": [],
       "all_listings": [
         {
@@ -508,7 +562,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sa_yokohama/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-03T04:16:24",
+      "checked_at": "2026-12-04T07:54:51",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -518,20 +572,9 @@
       "description": "鶴巻温泉駅徒歩5分以内（〜9000万・50㎡以上）",
       "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
-      "status": "changed",
-      "checked_at": "2026-12-03T04:16:24",
-      "new_listings": [
-        {
-          "id": "22312986",
-          "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/nc_22312986/",
-          "name": "レクセルマンション鶴巻温泉",
-          "price": "2780万円",
-          "area": "82.8m2",
-          "madori": "3LDK",
-          "traffic": "小田急小田原線「鶴巻温泉」徒歩4分",
-          "location": "神奈川県秦野市鶴巻北２"
-        }
-      ],
+      "status": "unchanged",
+      "checked_at": "2026-12-04T07:54:51",
+      "new_listings": [],
       "all_listings": [
         {
           "id": "21321790",
