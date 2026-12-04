@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T20:03:32",
+  "generated_at": "2026-12-04T07:19:04",
   "sites": [
     {
       "name": "横浜市 プレミアム商品券",
@@ -7,23 +7,23 @@
       "url": "https://www.city.yokohama.lg.jp/business/kigyoshien/syogyo/eventinfo/r8/premium.html",
       "extract": "announcements",
       "status": "changed",
-      "checked_at": "2026-11-26T20:03:32",
+      "checked_at": "2026-12-04T07:19:04",
       "new_keys": [
-        "11月販売::【完売】ひらがな商店街ウエストアベニュー、ひらがな商店街、石川町裏通り会",
+        "11月販売::【完売】上星川商店会",
         "10月販売::【完売】北山田商業振興会",
         "10月販売::金沢区商店街連合会",
         "10月販売::原宿商店街松栄会",
-        "10月販売::星川商店会",
+        "10月販売::【完売】星川商店会",
         "10月販売::左近山ショッピングセンター",
         "10月販売::【完売】金沢文庫すずらん通り商店会、金沢文庫ふれあい商店街",
         "10月販売::【完売】あざみ野商店会協同組合",
-        "10月販売::伊勢佐木町７丁目商栄会",
+        "10月販売::【完売】伊勢佐木町７丁目商栄会",
         "10月販売::【完売】藤棚商店会",
         "９月販売::【完売】馬車道商店街協同組合",
         "９月販売::【完売】大倉山エルム通り商店会、大倉山レモンロード商店会",
         "９月販売::【完売】長津田商店街協同組合",
         "９月販売::南川商店会",
-        "９月販売::鴨居商栄会",
+        "９月販売::【完売】鴨居商栄会",
         "９月販売::【完売】戸塚区商店街連合会",
         "９月販売::【完売】協同組合伊勢佐木町商店街、伊勢佐木町１・２丁目地区商店街振興組合",
         "９月販売::【完売】本郷町商栄会、本牧リボンファンストリート商店会",
@@ -31,7 +31,7 @@
         "９月販売::【完売】洪福寺松原商店街振興組合",
         "９月販売::【完売】藤棚一番街協同組合、西前中央商店会",
         "９月販売::【完売】菊名東口商栄会",
-        "９月販売::【期間終了】横浜駅西口商店会連合会",
+        "９月販売::【終了】横浜駅西口商店会連合会",
         "８月販売【完売】::【完売】桜木町ぴおシティ商店会",
         "８月販売【完売】::【完売】中山商店街協同組合 ※要事前申し込み",
         "８月販売【完売】::【完売】山元町二丁目商栄会・山元町一丁目誠商会",
@@ -96,7 +96,7 @@
               "links": []
             },
             {
-              "store": "上星川商店会",
+              "store": "【完売】上星川商店会",
               "details": [
                 "鮮魚ハリマ、バニヤンツリーベーカリー、ウッドハウス、Bar Riz、並美木モータース"
               ],
@@ -117,21 +117,21 @@
       "url": "https://www.jica.go.jp/domestic/yokohama/office/restaurant/index.html",
       "extract": "links",
       "status": "changed",
-      "checked_at": "2026-11-26T20:03:32",
+      "checked_at": "2026-12-04T07:19:04",
       "new_links": [
         {
-          "text": "日替わり・週替わりランチメニュー（11/30～12/6）",
-          "href": "https://www.jica.go.jp/domestic/yokohama/office/restaurant/__icsFiles/afieldfile/2026/11/25/LUNCH20261130.pdf"
+          "text": "日替わり・週替わりランチメニュー（12/7～12/13）",
+          "href": "https://www.jica.go.jp/domestic/yokohama/office/restaurant/__icsFiles/afieldfile/2026/12/04/LUNCH20261207.pdf"
         }
       ],
       "links": [
         {
-          "text": "日替わり・週替わりランチメニュー（11/30～12/6）",
-          "href": "https://www.jica.go.jp/domestic/yokohama/office/restaurant/__icsFiles/afieldfile/2026/11/25/LUNCH20261130.pdf"
+          "text": "日替わり・週替わりランチメニュー（12/7～12/13）",
+          "href": "https://www.jica.go.jp/domestic/yokohama/office/restaurant/__icsFiles/afieldfile/2026/12/04/LUNCH20261207.pdf"
         },
         {
-          "text": "日替わり・週替わりランチメニュー（11/23～11/29）",
-          "href": "https://www.jica.go.jp/domestic/yokohama/office/restaurant/__icsFiles/afieldfile/2026/11/18/LUNCH20261123.pdf"
+          "text": "日替わり・週替わりランチメニュー（11/30～12/6）",
+          "href": "https://www.jica.go.jp/domestic/yokohama/office/restaurant/__icsFiles/afieldfile/2026/11/25/LUNCH20261130.pdf"
         }
       ]
     },
@@ -141,21 +141,27 @@
       "url": "https://www.yokohama-jyubankan.co.jp/news/",
       "extract": "show_schedule",
       "status": "changed",
-      "checked_at": "2026-11-26T20:03:32",
+      "checked_at": "2026-12-04T07:19:04",
       "new_shows": [
         {
-          "url": "https://www.yokohama-jyubankan.co.jp/news/%e4%be%a1%e6%a0%bc%e6%94%b9%e5%ae%9a%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-2/",
-          "artist": "価格改定のお知らせ  2026年10月〜",
-          "date": "2026.09.26",
-          "title": "価格改定のお知らせ  2026年10月〜"
+          "url": "https://www.yokohama-jyubankan.co.jp/news/2026-%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%82%b1%e3%83%bc%e3%82%ad%e3%81%94%e4%ba%88%e7%b4%84%e6%89%bf%e3%82%8a%e4%b8%ad%ef%bc%86%e3%82%b7%e3%83%a5%e3%83%88%e3%83%bc%e3%83%ac%e3%83%b3/",
+          "artist": "2026 クリスマスケーキ(ご予約承り中)＆シュトーレン",
+          "date": "2026.11.27",
+          "title": "2026 クリスマスケーキ(ご予約承り中)＆シュトーレン"
         }
       ],
       "urls": [
+        "https://www.yokohama-jyubankan.co.jp/news/2026-%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%82%b1%e3%83%bc%e3%82%ad%e3%81%94%e4%ba%88%e7%b4%84%e6%89%bf%e3%82%8a%e4%b8%ad%ef%bc%86%e3%82%b7%e3%83%a5%e3%83%88%e3%83%bc%e3%83%ac%e3%83%b3/",
         "https://www.yokohama-jyubankan.co.jp/news/%e7%ac%ac285%e5%9b%9e%e3%80%8e%e3%81%b6%e3%81%a9%e3%81%86%e3%81%ae%e9%a4%a8%e3%80%8f%e3%83%af%e3%82%a4%e3%83%b3%e3%81%a8%e7%be%8e%e9%a3%9f%e3%82%92%e6%a5%bd%e3%81%97%e3%82%80%e4%bc%9a%e3%81%ae/",
-        "https://www.yokohama-jyubankan.co.jp/news/%e9%a6%ac%e8%bb%8a%e9%81%93%e5%8d%81%e7%95%aa%e9%a4%a8%e7%89%b9%e8%a3%bd-%e6%b4%8b%e9%a2%a8%e3%81%8a%e3%81%9b%e3%81%a1-%e9%99%90%e5%ae%9a30%e3%82%bb%e3%83%83%e3%83%88%e5%9b%9b%e4%ba%ba%e5%89%8d-3/",
-        "https://www.yokohama-jyubankan.co.jp/news/%e4%be%a1%e6%a0%bc%e6%94%b9%e5%ae%9a%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-2/"
+        "https://www.yokohama-jyubankan.co.jp/news/%e9%a6%ac%e8%bb%8a%e9%81%93%e5%8d%81%e7%95%aa%e9%a4%a8%e7%89%b9%e8%a3%bd-%e6%b4%8b%e9%a2%a8%e3%81%8a%e3%81%9b%e3%81%a1-%e9%99%90%e5%ae%9a30%e3%82%bb%e3%83%83%e3%83%88%e5%9b%9b%e4%ba%ba%e5%89%8d-3/"
       ],
       "shows": [
+        {
+          "url": "https://www.yokohama-jyubankan.co.jp/news/2026-%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%82%b1%e3%83%bc%e3%82%ad%e3%81%94%e4%ba%88%e7%b4%84%e6%89%bf%e3%82%8a%e4%b8%ad%ef%bc%86%e3%82%b7%e3%83%a5%e3%83%88%e3%83%bc%e3%83%ac%e3%83%b3/",
+          "artist": "2026 クリスマスケーキ(ご予約承り中)＆シュトーレン",
+          "date": "2026.11.27",
+          "title": "2026 クリスマスケーキ(ご予約承り中)＆シュトーレン"
+        },
         {
           "url": "https://www.yokohama-jyubankan.co.jp/news/%e7%ac%ac285%e5%9b%9e%e3%80%8e%e3%81%b6%e3%81%a9%e3%81%86%e3%81%ae%e9%a4%a8%e3%80%8f%e3%83%af%e3%82%a4%e3%83%b3%e3%81%a8%e7%be%8e%e9%a3%9f%e3%82%92%e6%a5%bd%e3%81%97%e3%82%80%e4%bc%9a%e3%81%ae/",
           "artist": "第285回『ぶどうの館』ワインと美食を楽しむ会のご案内      2026年12月4日(金)",
@@ -167,12 +173,6 @@
           "artist": "馬車道十番館特製 洋風おせち 限定30セット(四人前) ご予約承り中",
           "date": "2026.10.21",
           "title": "馬車道十番館特製 洋風おせち 限定30セット(四人前) ご予約承り中"
-        },
-        {
-          "url": "https://www.yokohama-jyubankan.co.jp/news/%e4%be%a1%e6%a0%bc%e6%94%b9%e5%ae%9a%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-2/",
-          "artist": "価格改定のお知らせ  2026年10月〜",
-          "date": "2026.09.26",
-          "title": "価格改定のお知らせ  2026年10月〜"
         }
       ]
     },
@@ -182,106 +182,115 @@
       "url": "https://www.billboard-live.com/yokohama/whats-new",
       "extract": "venue_news",
       "status": "changed",
-      "checked_at": "2026-11-26T20:03:32",
+      "checked_at": "2026-12-04T07:19:04",
       "new_events": [
         {
-          "item_id": "50742",
-          "event_id": "ev-21863",
+          "item_id": "50979",
+          "event_id": "ev-21879",
           "tag": "新規公演決定",
-          "content": "金本泰潤 Billboard Live 「YOUSORO」 ～数々の名作ミュージカルで大役を務めてきた金本泰潤が万を期してビルボードライブに初登場～",
-          "show_date": "2027.3.14(Sun)",
-          "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21863"
+          "content": "織田哲郎 『幻奏夜XI』 ～織田哲郎が贈る『幻奏夜』第11弾の開催が決定、名手ぞろいのストリングス・アンサンブルとともに特別なアレンジで名曲の数々を歌う～",
+          "show_date": "2027.3.28(Sun)",
+          "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21879"
         },
         {
-          "item_id": "50544",
-          "event_id": "ev-21858",
+          "item_id": "50852",
+          "event_id": "ev-21875",
           "tag": "新規公演決定",
-          "content": "Nirashinji（湘南乃風／若旦那）Billboard Live YOKOHAMA 2027 ～ 湘南乃風の“若旦那”こと新羅慎二、  初のビルボードライブ",
-          "show_date": "2027.2.7(Sun)",
-          "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21858"
+          "content": "飯島真理 Mari Iijima Live in Japan 2027 “Parallel” ～シンガー・ソングライター飯島真理、ビルボードライブでの4度目の帰",
+          "show_date": "2027.3.21(Sun)",
+          "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21875"
         },
         {
-          "item_id": "50550",
-          "event_id": "ev-21856",
+          "item_id": "50870",
+          "event_id": "ev-21859",
           "tag": "新規公演決定",
-          "content": "hitomi Billboard Live 2027 ～ 「LOVE2000」をはじめとした数多の名曲とともに90年代を代表するアーティスト・hitomiがおく",
-          "show_date": "2027.5.22(Sat)",
-          "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21856"
+          "content": "谷山浩子×長谷川カオナシ Special Session 2027 at Billboard Live～ビルボードライブ横浜で紡ぐ2日間のスペシャル・セッション",
+          "show_date": "2027.3.4(Thu)",
+          "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21859"
         },
         {
-          "item_id": "50563",
-          "event_id": "ev-21846",
+          "item_id": "50835",
+          "event_id": "ev-21872",
           "tag": "新規公演決定",
-          "content": "石崎ひゅーい 2027「キミがいるLIVE」-Piano Quintet- ～石崎ひゅーいが“ピアノ・クインテット”編成で魅せる特別なステージ、初の横浜公演を含",
-          "show_date": "2027.2.19(Fri)",
-          "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21846"
+          "content": "松下奈緒 prime nights 2027 -20th anniversary- ～音楽活動20周年を迎えた松下奈緒が、  誕生日当日を含むビルボードライブ・",
+          "show_date": "2027.2.4(Thu)",
+          "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21872"
         },
         {
-          "item_id": "50529",
-          "event_id": "ev-21854",
-          "tag": "新規公演決定",
-          "content": "大橋ちっぽけ Billboard Live 2027 ～シンガーソングライター・大橋ちっぽけがビルボードライブに初登場、オリジナリティ溢れる日本語ポップを響かせ",
-          "show_date": "2027.3.19(Fri)",
-          "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21854"
-        },
-        {
-          "item_id": "50332",
-          "event_id": "ev-21837",
-          "tag": "新規公演決定",
-          "content": "POLYPLUS LIVE at Billboard Live YOKOHAMA ～ POLYPLUSがビルボードライブ横浜に初登場。それぞれの個性が織りなす、",
-          "show_date": "2027.2.22(Mon)",
-          "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21837"
-        },
-        {
-          "item_id": "50537",
-          "event_id": "ev-21853",
-          "tag": "新規公演決定",
-          "content": "moon drop Billboard Live 2027 THE LOVE SHOW ～三重県伊勢市発、“愛だの恋だのラブソングだけを歌い続ける”生粋のライブ",
-          "show_date": "2027.2.13(Sat)",
-          "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21853"
-        },
-        {
-          "item_id": "50500",
-          "event_id": "ev-21786",
-          "tag": "新規公演決定",
-          "content": "GLAY TAKURO、RADWIMPS 山口智史 RESONANCE 音楽と科学で鳴らす未来（Music × Science） ～GLAY TAKURO×RA",
-          "show_date": "2027.1.25(Mon)",
-          "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21786"
-        },
-        {
-          "item_id": "50511",
-          "event_id": null,
+          "item_id": "50797",
+          "event_id": "ev-21869",
           "tag": "",
-          "content": "連休明けの11/24に公演を控える中島ノブユキから、ビデオメッセージが到着。",
-          "show_date": "",
-          "url": "https://youtube.com/shorts/VRmycIJsZ3o"
+          "content": "高瀬統也 at Billboard Live YOKOHAMA ～香港の3冠を達成し、世界各国のチャートで1位を獲得。躍進を続けるシンガーソングライター、高瀬統",
+          "show_date": "2027.3.26(Fri)",
+          "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21869"
         }
       ],
       "ticket_updates": [],
       "item_ids": [
+        "50979",
+        "50852",
+        "50870",
+        "50835",
+        "50797",
         "50742",
         "50544",
         "50550",
         "50563",
-        "50529",
-        "50332",
-        "50537",
-        "50500",
-        "50511",
-        "50425"
+        "50529"
       ],
       "event_ids": [
-        "ev-21856",
-        "ev-21838",
-        "ev-21854",
-        "ev-21853",
-        "ev-21858",
-        "ev-21837",
         "ev-21863",
-        "ev-21786",
-        "ev-21846"
+        "ev-21872",
+        "ev-21854",
+        "ev-21846",
+        "ev-21858",
+        "ev-21869",
+        "ev-21856",
+        "ev-21875",
+        "ev-21879",
+        "ev-21859"
       ],
       "all_items": [
+        {
+          "item_id": "50979",
+          "event_id": "ev-21879",
+          "tag": "新規公演決定",
+          "content": "織田哲郎 『幻奏夜XI』 ～織田哲郎が贈る『幻奏夜』第11弾の開催が決定、名手ぞろいのストリングス・アンサンブルとともに特別なアレンジで名曲の数々を歌う～",
+          "show_date": "2027.3.28(Sun)",
+          "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21879"
+        },
+        {
+          "item_id": "50852",
+          "event_id": "ev-21875",
+          "tag": "新規公演決定",
+          "content": "飯島真理 Mari Iijima Live in Japan 2027 “Parallel” ～シンガー・ソングライター飯島真理、ビルボードライブでの4度目の帰",
+          "show_date": "2027.3.21(Sun)",
+          "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21875"
+        },
+        {
+          "item_id": "50870",
+          "event_id": "ev-21859",
+          "tag": "新規公演決定",
+          "content": "谷山浩子×長谷川カオナシ Special Session 2027 at Billboard Live～ビルボードライブ横浜で紡ぐ2日間のスペシャル・セッション",
+          "show_date": "2027.3.4(Thu)",
+          "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21859"
+        },
+        {
+          "item_id": "50835",
+          "event_id": "ev-21872",
+          "tag": "新規公演決定",
+          "content": "松下奈緒 prime nights 2027 -20th anniversary- ～音楽活動20周年を迎えた松下奈緒が、  誕生日当日を含むビルボードライブ・",
+          "show_date": "2027.2.4(Thu)",
+          "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21872"
+        },
+        {
+          "item_id": "50797",
+          "event_id": "ev-21869",
+          "tag": "",
+          "content": "高瀬統也 at Billboard Live YOKOHAMA ～香港の3冠を達成し、世界各国のチャートで1位を獲得。躍進を続けるシンガーソングライター、高瀬統",
+          "show_date": "2027.3.26(Fri)",
+          "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21869"
+        },
         {
           "item_id": "50742",
           "event_id": "ev-21863",
@@ -321,46 +330,6 @@
           "content": "大橋ちっぽけ Billboard Live 2027 ～シンガーソングライター・大橋ちっぽけがビルボードライブに初登場、オリジナリティ溢れる日本語ポップを響かせ",
           "show_date": "2027.3.19(Fri)",
           "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21854"
-        },
-        {
-          "item_id": "50332",
-          "event_id": "ev-21837",
-          "tag": "新規公演決定",
-          "content": "POLYPLUS LIVE at Billboard Live YOKOHAMA ～ POLYPLUSがビルボードライブ横浜に初登場。それぞれの個性が織りなす、",
-          "show_date": "2027.2.22(Mon)",
-          "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21837"
-        },
-        {
-          "item_id": "50537",
-          "event_id": "ev-21853",
-          "tag": "新規公演決定",
-          "content": "moon drop Billboard Live 2027 THE LOVE SHOW ～三重県伊勢市発、“愛だの恋だのラブソングだけを歌い続ける”生粋のライブ",
-          "show_date": "2027.2.13(Sat)",
-          "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21853"
-        },
-        {
-          "item_id": "50500",
-          "event_id": "ev-21786",
-          "tag": "新規公演決定",
-          "content": "GLAY TAKURO、RADWIMPS 山口智史 RESONANCE 音楽と科学で鳴らす未来（Music × Science） ～GLAY TAKURO×RA",
-          "show_date": "2027.1.25(Mon)",
-          "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21786"
-        },
-        {
-          "item_id": "50511",
-          "event_id": null,
-          "tag": "",
-          "content": "連休明けの11/24に公演を控える中島ノブユキから、ビデオメッセージが到着。",
-          "show_date": "",
-          "url": "https://youtube.com/shorts/VRmycIJsZ3o"
-        },
-        {
-          "item_id": "50425",
-          "event_id": "ev-21838",
-          "tag": "新規公演決定",
-          "content": "The TRAVELLERS with 藤井尚之 中村達也 2027 ～The TRAVELLERSに藤井尚之＆中村達也が集結。豪華共演で贈る、熱狂のスウィング",
-          "show_date": "2027.2.12(Fri)",
-          "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21838"
         }
       ]
     },
@@ -369,51 +338,14 @@
       "description": "新着公演情報（全月対応）",
       "url": "https://k-arena.com/schedule/",
       "extract": "wp_schedule_api",
-      "status": "changed",
-      "checked_at": "2026-11-26T20:03:32",
-      "new_shows": [
-        {
-          "id": 7405,
-          "url": "https://k-arena.com/schedule/20270530-1/",
-          "artist": "Ave Mujica 8th LIVE 「Discrimen Fati」",
-          "date": "2027.05.30",
-          "title": "Ave Mujica 8th LIVE 「Discrimen Fati」"
-        },
-        {
-          "id": 7404,
-          "url": "https://k-arena.com/schedule/20270529-1/",
-          "artist": "Ave Mujica 8th LIVE 「Discrimen Fati」",
-          "date": "2027.05.29",
-          "title": "Ave Mujica 8th LIVE 「Discrimen Fati」"
-        },
-        {
-          "id": 7403,
-          "url": "https://k-arena.com/schedule/20270430-1/",
-          "artist": "MyGO!!!!! 10th LIVE 「僕たちのいまを越えて」",
-          "date": "2027.04.30",
-          "title": "MyGO!!!!! 10th LIVE 「僕たちのいまを越えて」"
-        },
-        {
-          "id": 7402,
-          "url": "https://k-arena.com/schedule/20270429-1/",
-          "artist": "MyGO!!!!! 10th LIVE 「僕たちのいまを越えて」",
-          "date": "2027.04.29",
-          "title": "MyGO!!!!! 10th LIVE 「僕たちのいまを越えて」"
-        },
-        {
-          "id": 7400,
-          "url": "https://k-arena.com/schedule/20261201-1/",
-          "artist": "企業利用",
-          "date": "2026.12.01",
-          "title": "企業利用"
-        }
-      ],
+      "status": "unchanged",
+      "checked_at": "2026-12-04T07:19:04",
+      "new_shows": [],
       "ids": [
         7405,
         7404,
         7403,
         7402,
-        7400,
         7390,
         7389,
         7387,
@@ -454,8 +386,6 @@
         7248,
         7247,
         7245,
-        7227,
-        7225,
         7210,
         7209,
         7208,
@@ -510,13 +440,6 @@
           "artist": "MyGO!!!!! 10th LIVE 「僕たちのいまを越えて」",
           "date": "2027.04.29",
           "title": "MyGO!!!!! 10th LIVE 「僕たちのいまを越えて」"
-        },
-        {
-          "id": 7400,
-          "url": "https://k-arena.com/schedule/20261201-1/",
-          "artist": "企業利用",
-          "date": "2026.12.01",
-          "title": "企業利用"
         },
         {
           "id": 7390,
@@ -799,20 +722,6 @@
           "title": "Mrs. GREEN APPLE on “Harmony2”"
         },
         {
-          "id": 7227,
-          "url": "https://k-arena.com/schedule/20261129-1/",
-          "artist": "THE IDOLM＠STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ~ for your ONE ~",
-          "date": "2026.11.29",
-          "title": "THE IDOLM＠STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ~ for your ONE ~"
-        },
-        {
-          "id": 7225,
-          "url": "https://k-arena.com/schedule/20261128-1/",
-          "artist": "THE IDOLM＠STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ~ for your ONE ~",
-          "date": "2026.11.28",
-          "title": "THE IDOLM＠STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ~ for your ONE ~"
-        },
-        {
           "id": 7210,
           "url": "https://k-arena.com/schedule/20270503-1/",
           "artist": "AIMYON TOUR 2027 – cosmic % –",
@@ -995,52 +904,219 @@
       "url": "https://www.zepp.co.jp/hall/yokohama/schedule/",
       "extract": "show_schedule",
       "status": "changed",
-      "checked_at": "2026-11-26T20:03:32",
+      "checked_at": "2026-12-04T07:19:04",
       "new_shows": [
         {
-          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=162419",
-          "artist": "DIR EN GREY",
-          "date": "2026.11.30",
-          "title": "DIR EN GREY 30th Anniversary列島激震行脚2026 Nothing XXX Ugly"
+          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=167300",
+          "artist": "特撮がるずリアルピースO-MENZたいり",
+          "date": "2026.12.4",
+          "title": "BABY HEROINE PARTY"
+        },
+        {
+          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=163561",
+          "artist": "小山慶一郎",
+          "date": "2026.12.8",
+          "title": "CHOI集会 〜ごちそうさま〜全国!? Zeppツアー in クリスマス 2026"
+        },
+        {
+          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=162883",
+          "artist": "小山慶一郎",
+          "date": "2026.12.9",
+          "title": "CHOI集会 〜ごちそうさま〜全国!? Zeppツアー in クリスマス 2026"
+        },
+        {
+          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=162884",
+          "artist": "JOY-POPS（村越弘明+土屋公平）",
+          "date": "2026.12.10",
+          "title": "JOY-POPS LIVE2026 【SLOW BLUES】"
+        },
+        {
+          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=155670",
+          "artist": "",
+          "date": "2026.12.11",
+          "title": "Private"
+        },
+        {
+          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=167024",
+          "artist": "向井秀徳・松重豊",
+          "date": "2026.12.13",
+          "title": "FMヨコハマ「深夜の⾳楽⾷堂」10th ANNIVERSARY  向井秀徳×松重豊〜地獄の諸⾏無常〜"
+        },
+        {
+          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=163386",
+          "artist": "ゲスの極み乙女",
+          "date": "2026.12.15",
+          "title": "TOUR 2026「おかしなダンス」"
+        },
+        {
+          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=168348",
+          "artist": "",
+          "date": "2026.12.16",
+          "title": "Private"
+        },
+        {
+          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=157847",
+          "artist": "",
+          "date": "2026.12.18",
+          "title": "GKKJ CLIMAX OF THE YEAR 2026"
+        },
+        {
+          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=160222",
+          "artist": "ヒルクライム",
+          "date": "2026.12.19",
+          "title": "ヒルクライム ZEPP TOUR「2026」"
+        },
+        {
+          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=157848",
+          "artist": "綱啓永",
+          "date": "2026.12.23",
+          "title": "綱啓永バースデーイベント「TSUNA HOUSE 2026」"
+        },
+        {
+          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=157475",
+          "artist": "川上洋平",
+          "date": "2026.12.24",
+          "title": "Yoohei Kawakami TOUR #room665"
+        },
+        {
+          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=157476",
+          "artist": "川上洋平",
+          "date": "2026.12.25",
+          "title": "Yoohei Kawakami TOUR #room665"
+        },
+        {
+          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=158696",
+          "artist": "あらき",
+          "date": "2026.12.26",
+          "title": "LIVE ARK ODYSSEY"
+        },
+        {
+          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=160187",
+          "artist": "TAGRIGHT",
+          "date": "2026.12.27",
+          "title": "TAGRIGHT ZEPP TOUR 「Take A Guess」"
+        },
+        {
+          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=162089",
+          "artist": "D'ESPAIRSRAY",
+          "date": "2026.12.30",
+          "title": "LIVE 2026「CLIMAX」"
         }
       ],
       "urls": [
-        "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=162487",
-        "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=156913",
-        "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=156914",
-        "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=165003",
-        "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=162419"
+        "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=167300",
+        "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=163561",
+        "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=162883",
+        "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=162884",
+        "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=155670",
+        "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=167024",
+        "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=163386",
+        "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=168348",
+        "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=157847",
+        "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=160222",
+        "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=157848",
+        "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=157475",
+        "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=157476",
+        "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=158696",
+        "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=160187",
+        "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=162089"
       ],
       "shows": [
         {
-          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=162487",
-          "artist": "betcover!!",
-          "date": "2026.11.26",
-          "title": "new portrait tour"
+          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=167300",
+          "artist": "特撮がるずリアルピースO-MENZたいり",
+          "date": "2026.12.4",
+          "title": "BABY HEROINE PARTY"
         },
         {
-          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=156913",
-          "artist": "WATWING",
-          "date": "2026.11.27",
-          "title": "WATWING Zepp Live Tour「love」"
+          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=163561",
+          "artist": "小山慶一郎",
+          "date": "2026.12.8",
+          "title": "CHOI集会 〜ごちそうさま〜全国!? Zeppツアー in クリスマス 2026"
         },
         {
-          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=156914",
-          "artist": "WATWING",
-          "date": "2026.11.28",
-          "title": "WATWING Zepp Live Tour「love」"
+          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=162883",
+          "artist": "小山慶一郎",
+          "date": "2026.12.9",
+          "title": "CHOI集会 〜ごちそうさま〜全国!? Zeppツアー in クリスマス 2026"
         },
         {
-          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=165003",
-          "artist": "関 智一（源九郎義経 役）高橋直純（ヒノエ 役）井上和彦（梶原景時 役）保志総一朗（平 敦盛 役）浜田賢二（銀／平 知盛 役）鳥海浩輔（藤原泰衡 役）【声の出演】　宮田幸季（武蔵坊弁慶 役）",
-          "date": "2026.11.29",
-          "title": "ネオロマンス♡フェスタ 遙かなる時空の中で３ 平泉の夢"
+          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=162884",
+          "artist": "JOY-POPS（村越弘明+土屋公平）",
+          "date": "2026.12.10",
+          "title": "JOY-POPS LIVE2026 【SLOW BLUES】"
         },
         {
-          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=162419",
-          "artist": "DIR EN GREY",
-          "date": "2026.11.30",
-          "title": "DIR EN GREY 30th Anniversary列島激震行脚2026 Nothing XXX Ugly"
+          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=155670",
+          "artist": "",
+          "date": "2026.12.11",
+          "title": "Private"
+        },
+        {
+          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=167024",
+          "artist": "向井秀徳・松重豊",
+          "date": "2026.12.13",
+          "title": "FMヨコハマ「深夜の⾳楽⾷堂」10th ANNIVERSARY  向井秀徳×松重豊〜地獄の諸⾏無常〜"
+        },
+        {
+          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=163386",
+          "artist": "ゲスの極み乙女",
+          "date": "2026.12.15",
+          "title": "TOUR 2026「おかしなダンス」"
+        },
+        {
+          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=168348",
+          "artist": "",
+          "date": "2026.12.16",
+          "title": "Private"
+        },
+        {
+          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=157847",
+          "artist": "",
+          "date": "2026.12.18",
+          "title": "GKKJ CLIMAX OF THE YEAR 2026"
+        },
+        {
+          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=160222",
+          "artist": "ヒルクライム",
+          "date": "2026.12.19",
+          "title": "ヒルクライム ZEPP TOUR「2026」"
+        },
+        {
+          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=157848",
+          "artist": "綱啓永",
+          "date": "2026.12.23",
+          "title": "綱啓永バースデーイベント「TSUNA HOUSE 2026」"
+        },
+        {
+          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=157475",
+          "artist": "川上洋平",
+          "date": "2026.12.24",
+          "title": "Yoohei Kawakami TOUR #room665"
+        },
+        {
+          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=157476",
+          "artist": "川上洋平",
+          "date": "2026.12.25",
+          "title": "Yoohei Kawakami TOUR #room665"
+        },
+        {
+          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=158696",
+          "artist": "あらき",
+          "date": "2026.12.26",
+          "title": "LIVE ARK ODYSSEY"
+        },
+        {
+          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=160187",
+          "artist": "TAGRIGHT",
+          "date": "2026.12.27",
+          "title": "TAGRIGHT ZEPP TOUR 「Take A Guess」"
+        },
+        {
+          "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=162089",
+          "artist": "D'ESPAIRSRAY",
+          "date": "2026.12.30",
+          "title": "LIVE 2026「CLIMAX」"
         }
       ]
     },
@@ -1049,13 +1125,41 @@
       "description": "新着公演情報",
       "url": "https://pia-arena-mm.jp/event@p1=2026&p2=06.html",
       "extract": "show_schedule",
-      "status": "unchanged",
-      "checked_at": "2026-11-26T20:03:32",
-      "new_shows": [],
+      "status": "changed",
+      "checked_at": "2026-12-04T07:19:04",
+      "new_shows": [
+        {
+          "url": "https://pia-arena-mm.jp/event/6602.html",
+          "artist": "ReoNa",
+          "date": "2027.03.06",
+          "title": "ReoNa"
+        },
+        {
+          "url": "https://pia-arena-mm.jp/event/6605.html",
+          "artist": "ReoNa",
+          "date": "2027.03.07",
+          "title": "ReoNa"
+        },
+        {
+          "url": "https://pia-arena-mm.jp/event/7437.html",
+          "artist": "ももいろクローバーZ",
+          "date": "2027.03.20",
+          "title": "ももいろクローバーZ"
+        },
+        {
+          "url": "https://pia-arena-mm.jp/event/7441.html",
+          "artist": "ももいろクローバーZ",
+          "date": "2027.03.21",
+          "title": "ももいろクローバーZ"
+        },
+        {
+          "url": "https://pia-arena-mm.jp/event/6802.html",
+          "artist": "Tani Yuuki",
+          "date": "2027.03.22",
+          "title": "Tani Yuuki"
+        }
+      ],
       "urls": [
-        "https://pia-arena-mm.jp/event/7009.html",
-        "https://pia-arena-mm.jp/event/7014.html",
-        "https://pia-arena-mm.jp/event/7393.html",
         "https://pia-arena-mm.jp/event/7406.html",
         "https://pia-arena-mm.jp/event/7281.html",
         "https://pia-arena-mm.jp/event/7283.html",
@@ -1081,27 +1185,14 @@
         "https://pia-arena-mm.jp/event/7087.html",
         "https://pia-arena-mm.jp/event/7090.html",
         "https://pia-arena-mm.jp/event/7125.html",
-        "https://pia-arena-mm.jp/event/7127.html"
+        "https://pia-arena-mm.jp/event/7127.html",
+        "https://pia-arena-mm.jp/event/6602.html",
+        "https://pia-arena-mm.jp/event/6605.html",
+        "https://pia-arena-mm.jp/event/7437.html",
+        "https://pia-arena-mm.jp/event/7441.html",
+        "https://pia-arena-mm.jp/event/6802.html"
       ],
       "shows": [
-        {
-          "url": "https://pia-arena-mm.jp/event/7009.html",
-          "artist": "山下智久",
-          "date": "2026.11.28",
-          "title": "山下智久"
-        },
-        {
-          "url": "https://pia-arena-mm.jp/event/7014.html",
-          "artist": "山下智久",
-          "date": "2026.11.29",
-          "title": "山下智久"
-        },
-        {
-          "url": "https://pia-arena-mm.jp/event/7393.html",
-          "artist": "アンジュルム",
-          "date": "2026.12.02",
-          "title": "アンジュルム"
-        },
         {
           "url": "https://pia-arena-mm.jp/event/7406.html",
           "artist": "NewsPicks PresentsBLACK or WHITE 大天下獲り FESTIVAL２",
@@ -1257,6 +1348,36 @@
           "artist": "平井 大",
           "date": "2027.02.11",
           "title": "平井 大"
+        },
+        {
+          "url": "https://pia-arena-mm.jp/event/6602.html",
+          "artist": "ReoNa",
+          "date": "2027.03.06",
+          "title": "ReoNa"
+        },
+        {
+          "url": "https://pia-arena-mm.jp/event/6605.html",
+          "artist": "ReoNa",
+          "date": "2027.03.07",
+          "title": "ReoNa"
+        },
+        {
+          "url": "https://pia-arena-mm.jp/event/7437.html",
+          "artist": "ももいろクローバーZ",
+          "date": "2027.03.20",
+          "title": "ももいろクローバーZ"
+        },
+        {
+          "url": "https://pia-arena-mm.jp/event/7441.html",
+          "artist": "ももいろクローバーZ",
+          "date": "2027.03.21",
+          "title": "ももいろクローバーZ"
+        },
+        {
+          "url": "https://pia-arena-mm.jp/event/6802.html",
+          "artist": "Tani Yuuki",
+          "date": "2027.03.22",
+          "title": "Tani Yuuki"
         }
       ]
     },
@@ -1266,26 +1387,22 @@
       "url": "https://landmarkhall.jp/schedule/",
       "extract": "show_schedule",
       "status": "changed",
-      "checked_at": "2026-11-26T20:03:32",
+      "checked_at": "2026-12-04T07:19:04",
       "new_shows": [
         {
-          "url": "https://landmarkhall.jp/schedule/2027/01/11014/",
-          "artist": "横浜ランドマークタワー presents FUTURESCAPE 大新年会",
-          "date": "2027.1.2",
+          "url": "https://landmarkhall.jp/schedule/2026/12/11029/",
+          "artist": "スターアイドルサミット vol.27",
+          "date": "2026.12.13",
           "title": ""
         }
       ],
       "urls": [
-        "https://landmarkhall.jp/schedule/2026/11/10921/",
-        "https://landmarkhall.jp/schedule/2026/11/10920/",
-        "https://landmarkhall.jp/schedule/2026/11/10919/",
-        "https://landmarkhall.jp/schedule/2026/12/10951/",
-        "https://landmarkhall.jp/schedule/2026/12/10766/",
         "https://landmarkhall.jp/schedule/2026/12/10994/",
         "https://landmarkhall.jp/schedule/2026/12/10726/",
         "https://landmarkhall.jp/schedule/2026/12/10999/",
         "https://landmarkhall.jp/schedule/2026/12/10358/",
         "https://landmarkhall.jp/schedule/2026/12/10786/",
+        "https://landmarkhall.jp/schedule/2026/12/11029/",
         "https://landmarkhall.jp/schedule/2026/12/10907/",
         "https://landmarkhall.jp/schedule/2026/12/10899/",
         "https://landmarkhall.jp/schedule/2026/12/10758/",
@@ -1300,36 +1417,6 @@
         "https://landmarkhall.jp/schedule/2027/02/10865/"
       ],
       "shows": [
-        {
-          "url": "https://landmarkhall.jp/schedule/2026/11/10921/",
-          "artist": "アイドルマスター シンデレラガールズ “シンデレラガール総選挙＆15th” Invitational P@rty !!",
-          "date": "2026.11.27",
-          "title": ""
-        },
-        {
-          "url": "https://landmarkhall.jp/schedule/2026/11/10920/",
-          "artist": "アイドルマスター シンデレラガールズ “シンデレラガール総選挙＆15th” Invitational P@rty !!",
-          "date": "2026.11.28",
-          "title": ""
-        },
-        {
-          "url": "https://landmarkhall.jp/schedule/2026/11/10919/",
-          "artist": "アイドルマスター シンデレラガールズ “シンデレラガール総選挙＆15th” Invitational P@rty !!",
-          "date": "2026.11.29",
-          "title": ""
-        },
-        {
-          "url": "https://landmarkhall.jp/schedule/2026/12/10951/",
-          "artist": "Cocco",
-          "date": "2026.12.2",
-          "title": ""
-        },
-        {
-          "url": "https://landmarkhall.jp/schedule/2026/12/10766/",
-          "artist": "杉山清貴",
-          "date": "2026.12.3",
-          "title": ""
-        },
         {
           "url": "https://landmarkhall.jp/schedule/2026/12/10994/",
           "artist": "ビビスタ ベースボール トーク＆ゲーム in 横浜",
@@ -1358,6 +1445,12 @@
           "url": "https://landmarkhall.jp/schedule/2026/12/10786/",
           "artist": "SUPER FANTASY",
           "date": "2026.12.12",
+          "title": ""
+        },
+        {
+          "url": "https://landmarkhall.jp/schedule/2026/12/11029/",
+          "artist": "スターアイドルサミット vol.27",
+          "date": "2026.12.13",
           "title": ""
         },
         {
@@ -1440,7 +1533,7 @@
       "url": "https://yokohama-minatomiraihall.jp/concert/calendar.html",
       "extract": "js_pending",
       "status": "unchanged",
-      "checked_at": "2026-11-26T20:03:32"
+      "checked_at": "2026-12-04T07:19:04"
     },
     {
       "name": "パシフィコ横浜 国立大ホール",
@@ -1448,7 +1541,7 @@
       "url": "https://www.pacifico.co.jp/event/",
       "extract": "js_pending",
       "status": "unchanged",
-      "checked_at": "2026-11-26T20:03:32"
+      "checked_at": "2026-12-04T07:19:04"
     }
   ]
 }
