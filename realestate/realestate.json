@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:18:15",
+  "generated_at": "2026-12-06T13:56:00",
   "sites": [
     {
       "name": "Global Base (Renocolle)",
@@ -7,7 +7,7 @@
       "url": "https://www.globalbase.jp/renocolle/obje/tab.php?tg2=other&madori=&moyori=&price_low=&price_high=9000&senyu_area_low=50&senyu_area_high=80",
       "extract": "globalbase",
       "status": "unchanged",
-      "checked_at": "2026-12-05T14:18:15",
+      "checked_at": "2026-12-06T13:56:00",
       "new_listings": [],
       "all_listings": [
         {
@@ -161,16 +161,6 @@
           "location": "東京都世田谷区弦巻2-23-15"
         },
         {
-          "id": "5477",
-          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5477",
-          "name": "ヴェルビュ大崎百反通り",
-          "price": "7,990万円価格改定",
-          "area": "55.04㎡",
-          "madori": "2LDK+WIC",
-          "traffic": "JR山手線・JR埼京線・りんかい線『大崎』駅徒歩8分",
-          "location": "東京都品川区西品川3-3-1"
-        },
-        {
           "id": "5557",
           "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5557",
           "name": "クレアホームズ和光丸山台",
@@ -257,7 +247,6 @@
         "5571",
         "5426",
         "5439",
-        "5477",
         "5557",
         "5502",
         "5560",
@@ -273,7 +262,7 @@
       "url": "https://www.meiwajisyo.co.jp/chukai/buy/sch/renovation_list.php",
       "extract": "meiwa",
       "status": "unchanged",
-      "checked_at": "2026-12-05T14:18:15",
+      "checked_at": "2026-12-06T13:56:00",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -284,7 +273,7 @@
       "url": "https://cowcamo.jp/update",
       "extract": "cowcamo",
       "status": "unchanged",
-      "checked_at": "2026-12-05T14:18:15",
+      "checked_at": "2026-12-06T13:56:00",
       "new_listings": [],
       "all_listings": [
         {
@@ -440,7 +429,7 @@
       "url": "https://www.realtokyoestate.co.jp/estate_search.php?mode=key&type%5B%5D=2&building_area_from=50",
       "extract": "rte",
       "status": "unchanged",
-      "checked_at": "2026-12-05T14:18:15",
+      "checked_at": "2026-12-06T13:56:00",
       "new_listings": [],
       "all_listings": [
         {
@@ -541,7 +530,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sa_yokohama/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-05T14:18:15",
+      "checked_at": "2026-12-06T13:56:00",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -551,90 +540,9 @@
       "description": "鶴巻温泉駅徒歩5分以内（〜9000万・50㎡以上）",
       "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
-      "status": "unchanged",
-      "checked_at": "2026-12-05T14:18:15",
-      "new_listings": [],
-      "all_listings": [
-        {
-          "id": "21321790",
-          "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/nc_21321790/",
-          "name": "ベルヴィル鶴巻",
-          "price": "1780万円",
-          "area": "85.66m2",
-          "madori": "3LDK",
-          "traffic": "小田急小田原線「鶴巻温泉」徒歩5分",
-          "location": "神奈川県秦野市鶴巻北２"
-        },
-        {
-          "id": "22312986",
-          "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/nc_22312986/",
-          "name": "レクセルマンション鶴巻温泉",
-          "price": "2780万円",
-          "area": "82.8m2",
-          "madori": "3LDK",
-          "traffic": "小田急小田原線「鶴巻温泉」徒歩4分",
-          "location": "神奈川県秦野市鶴巻北２"
-        },
-        {
-          "id": "20727433",
-          "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/nc_20727433/",
-          "name": "ライオンズマンション鶴巻温泉",
-          "price": "1180万円",
-          "area": "55.08m2",
-          "madori": "2DK",
-          "traffic": "小田急小田原線「鶴巻温泉」徒歩1分",
-          "location": "神奈川県秦野市鶴巻北２"
-        },
-        {
-          "id": "21298949",
-          "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/nc_21298949/",
-          "name": "鶴巻温泉サマリヤマンション",
-          "price": "1380万円",
-          "area": "85.48m2",
-          "madori": "3LDK",
-          "traffic": "小田急小田原線「鶴巻温泉」徒歩5分",
-          "location": "神奈川県秦野市鶴巻北１"
-        },
-        {
-          "id": "22310566",
-          "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/nc_22310566/",
-          "name": "ライオンズマンション鶴巻温泉",
-          "price": "1500万円",
-          "area": "72.37m2",
-          "madori": "3DK",
-          "traffic": "小田急小田原線「鶴巻温泉」徒歩1分",
-          "location": "神奈川県秦野市鶴巻北２"
-        },
-        {
-          "id": "21279975",
-          "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/nc_21279975/",
-          "name": "ベルヴィル鶴巻",
-          "price": "1680万円",
-          "area": "73.17m2",
-          "madori": "3LDK",
-          "traffic": "小田急小田原線「鶴巻温泉」徒歩5分",
-          "location": "神奈川県秦野市鶴巻北２"
-        },
-        {
-          "id": "21751654",
-          "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/nc_21751654/",
-          "name": "レクセルマンション鶴巻温泉",
-          "price": "2980万円",
-          "area": "78.49m2",
-          "madori": "3LDK",
-          "traffic": "小田急小田原線「鶴巻温泉」徒歩4分",
-          "location": "神奈川県秦野市鶴巻北２"
-        }
-      ],
-      "ids": [
-        "21321790",
-        "22312986",
-        "20727433",
-        "21298949",
-        "22310566",
-        "21279975",
-        "21751654"
-      ]
+      "status": "error",
+      "error": "HTTPSConnectionPool(host='suumo.jp', port=443): Max retries exceeded with url: /ms/chuko/kanagawa/sc_hadano/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8 (Caused by ConnectTimeoutError(<HTTPSConnection(host='suumo.jp', port=443) at 0x7ddc129b6950>, 'Connection to suumo.jp timed out. (connect timeout=20)'))",
+      "checked_at": "2026-12-06T13:56:00"
     }
   ]
 }
