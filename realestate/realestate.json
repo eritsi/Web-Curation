@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:05:03",
+  "generated_at": "2026-12-09T17:39:33",
   "sites": [
     {
       "name": "Global Base (Renocolle)",
@@ -7,7 +7,7 @@
       "url": "https://www.globalbase.jp/renocolle/obje/tab.php?tg2=other&madori=&moyori=&price_low=&price_high=9000&senyu_area_low=50&senyu_area_high=80",
       "extract": "globalbase",
       "status": "unchanged",
-      "checked_at": "2026-12-08T18:05:03",
+      "checked_at": "2026-12-09T17:39:33",
       "new_listings": [],
       "all_listings": [
         {
@@ -284,7 +284,7 @@
       "url": "https://www.meiwajisyo.co.jp/chukai/buy/sch/renovation_list.php",
       "extract": "meiwa",
       "status": "unchanged",
-      "checked_at": "2026-12-08T18:05:03",
+      "checked_at": "2026-12-09T17:39:33",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -294,10 +294,51 @@
       "description": "リノベ中古マンション（東京・神奈川・〜9000万・50㎡以上）",
       "url": "https://cowcamo.jp/update",
       "extract": "cowcamo",
-      "status": "unchanged",
-      "checked_at": "2026-12-08T18:05:03",
-      "new_listings": [],
+      "status": "changed",
+      "checked_at": "2026-12-09T17:39:33",
+      "new_listings": [
+        {
+          "id": "K4p7jdcaiEU",
+          "url": "https://cowcamo.jp/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C/%E6%A8%AA%E6%B5%9C%E5%B8%82%E6%B8%AF%E5%8C%97%E5%8C%BA/%E3%81%93%E3%81%86%E3%81%84%E3%81%86%E3%81%AE%E3%81%8C%E3%81%84%E3%81%84%E3%81%AE",
+          "name": "こういうのがいいの",
+          "price": "5,398万円",
+          "area": "85.07㎡",
+          "madori": "4LDK",
+          "traffic": "高田駅徒歩3分",
+          "location": "横浜市港北区高田東"
+        },
+        {
+          "id": "OjffZhbwgqo",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA/%E3%82%8F%E3%81%8C%E5%AE%B6%E3%81%AB%E5%B1%8A%E3%81%8F%E8%B4%88%E3%82%8A%E3%82%82%E3%81%AE",
+          "name": "わが家に届く贈りもの",
+          "price": "7,880万円",
+          "area": "80.64㎡",
+          "madori": "2LDK",
+          "traffic": "駒沢大学駅徒歩14分",
+          "location": "世田谷区野沢"
+        }
+      ],
       "all_listings": [
+        {
+          "id": "K4p7jdcaiEU",
+          "url": "https://cowcamo.jp/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C/%E6%A8%AA%E6%B5%9C%E5%B8%82%E6%B8%AF%E5%8C%97%E5%8C%BA/%E3%81%93%E3%81%86%E3%81%84%E3%81%86%E3%81%AE%E3%81%8C%E3%81%84%E3%81%84%E3%81%AE",
+          "name": "こういうのがいいの",
+          "price": "5,398万円",
+          "area": "85.07㎡",
+          "madori": "4LDK",
+          "traffic": "高田駅徒歩3分",
+          "location": "横浜市港北区高田東"
+        },
+        {
+          "id": "OjffZhbwgqo",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA/%E3%82%8F%E3%81%8C%E5%AE%B6%E3%81%AB%E5%B1%8A%E3%81%8F%E8%B4%88%E3%82%8A%E3%82%82%E3%81%AE",
+          "name": "わが家に届く贈りもの",
+          "price": "7,880万円",
+          "area": "80.64㎡",
+          "madori": "2LDK",
+          "traffic": "駒沢大学駅徒歩14分",
+          "location": "世田谷区野沢"
+        },
         {
           "id": "66hfSkqY6Zw",
           "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E7%B7%B4%E9%A6%AC%E5%8C%BA/%E3%81%B2%E3%82%89%E3%82%8A%E3%82%86%E3%82%89%E3%82%8A",
@@ -407,19 +448,11 @@
           "madori": "3LDK",
           "traffic": "西大島駅徒歩12分",
           "location": "江東区北砂"
-        },
-        {
-          "id": "mLsHow2Nkhc",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E7%B7%B4%E9%A6%AC%E5%8C%BA/4%E3%81%A4%E3%81%AE%E7%A8%AE%E3%81%8C%E8%8A%BD%E5%90%B9%E3%81%8F%E3%81%93%E3%82%8D",
-          "name": "4つの種が芽吹くころ",
-          "price": "7,980万円",
-          "area": "90.38㎡",
-          "madori": "4LDK",
-          "traffic": "光が丘駅徒歩7分",
-          "location": "練馬区光が丘"
         }
       ],
       "ids": [
+        "K4p7jdcaiEU",
+        "OjffZhbwgqo",
         "66hfSkqY6Zw",
         "bXtMRXcUWrk",
         "b7jEJczefOM",
@@ -430,8 +463,7 @@
         "Pzl96kZgHwA",
         "0ke5MYkW3nI",
         "yC4dBR5tqJQ",
-        "zJ9bGmi1Ym8",
-        "mLsHow2Nkhc"
+        "zJ9bGmi1Ym8"
       ]
     },
     {
@@ -439,30 +471,9 @@
       "description": "東京・神奈川 売買物件（〜9000万・50㎡以上）",
       "url": "https://www.realtokyoestate.co.jp/estate_search.php?mode=key&type%5B%5D=2&building_area_from=50",
       "extract": "rte",
-      "status": "changed",
-      "checked_at": "2026-12-08T18:05:03",
-      "new_listings": [
-        {
-          "id": "28189",
-          "url": "https://www.realtokyoestate.co.jp/estate.php?n=28189",
-          "name": "そだてる器",
-          "price": "2,870万円",
-          "area": "88.96㎡",
-          "madori": "",
-          "traffic": "小田急多摩線「唐木田」駅 徒歩13分",
-          "location": "多摩市鶴牧"
-        },
-        {
-          "id": "27308",
-          "url": "https://www.realtokyoestate.co.jp/estate.php?n=27308",
-          "name": "居心地の良さは細部に宿る",
-          "price": "5,480万円",
-          "area": "70.4㎡",
-          "madori": "",
-          "traffic": "東西線「葛西」駅 徒歩12分",
-          "location": "江戸川区東葛西"
-        }
-      ],
+      "status": "unchanged",
+      "checked_at": "2026-12-09T17:39:33",
+      "new_listings": [],
       "all_listings": [
         {
           "id": "28189",
@@ -573,7 +584,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sa_yokohama/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-08T18:05:03",
+      "checked_at": "2026-12-09T17:39:33",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -584,7 +595,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-08T18:05:03",
+      "checked_at": "2026-12-09T17:39:33",
       "new_listings": [],
       "all_listings": [
         {
