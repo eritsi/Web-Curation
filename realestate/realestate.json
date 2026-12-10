@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:39:33",
+  "generated_at": "2026-12-10T21:08:54",
   "sites": [
     {
       "name": "Global Base (Renocolle)",
@@ -7,7 +7,7 @@
       "url": "https://www.globalbase.jp/renocolle/obje/tab.php?tg2=other&madori=&moyori=&price_low=&price_high=9000&senyu_area_low=50&senyu_area_high=80",
       "extract": "globalbase",
       "status": "unchanged",
-      "checked_at": "2026-12-09T17:39:33",
+      "checked_at": "2026-12-10T21:08:54",
       "new_listings": [],
       "all_listings": [
         {
@@ -19,6 +19,16 @@
           "madori": "3LDK+2WIC",
           "traffic": "都営大江戸線『光が丘』駅徒歩6分",
           "location": "東京都練馬区光が丘7-3-7"
+        },
+        {
+          "id": "5592",
+          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5592",
+          "name": "パークホームズ志木ステーションファースト",
+          "price": "7,290万円",
+          "area": "70.44㎡",
+          "madori": "3LDK+WIC",
+          "traffic": "東武東上線『志木』駅徒歩2分",
+          "location": "埼玉県志木市本町5-17-5"
         },
         {
           "id": "5544",
@@ -231,16 +241,6 @@
           "location": "神奈川県横浜市中区扇町2-6-1"
         },
         {
-          "id": "5592",
-          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5592",
-          "name": "パークホームズ志木ステーションファースト",
-          "price": "7,290万円",
-          "area": "70.44㎡",
-          "madori": "3LDK+WIC",
-          "traffic": "東武東上線『志木』駅徒歩2分",
-          "location": "埼玉県志木市本町5-17-5"
-        },
-        {
           "id": "5497",
           "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5497",
           "name": "ウィスティリアヒルズ戸塚",
@@ -253,6 +253,7 @@
       ],
       "ids": [
         "5484",
+        "5592",
         "5544",
         "5572",
         "5576",
@@ -274,7 +275,6 @@
         "5583",
         "5557",
         "5560",
-        "5592",
         "5497"
       ]
     },
@@ -284,7 +284,7 @@
       "url": "https://www.meiwajisyo.co.jp/chukai/buy/sch/renovation_list.php",
       "extract": "meiwa",
       "status": "unchanged",
-      "checked_at": "2026-12-09T17:39:33",
+      "checked_at": "2026-12-10T21:08:54",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -295,30 +295,70 @@
       "url": "https://cowcamo.jp/update",
       "extract": "cowcamo",
       "status": "changed",
-      "checked_at": "2026-12-09T17:39:33",
+      "checked_at": "2026-12-10T21:08:54",
       "new_listings": [
         {
-          "id": "K4p7jdcaiEU",
-          "url": "https://cowcamo.jp/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C/%E6%A8%AA%E6%B5%9C%E5%B8%82%E6%B8%AF%E5%8C%97%E5%8C%BA/%E3%81%93%E3%81%86%E3%81%84%E3%81%86%E3%81%AE%E3%81%8C%E3%81%84%E3%81%84%E3%81%AE",
-          "name": "こういうのがいいの",
-          "price": "5,398万円",
-          "area": "85.07㎡",
-          "madori": "4LDK",
-          "traffic": "高田駅徒歩3分",
-          "location": "横浜市港北区高田東"
+          "id": "EV1V4OodPMc",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA/%E5%81%A5%E3%82%84%E3%81%8B%E3%81%AA%E3%83%AA%E3%82%BA%E3%83%A0",
+          "name": "健やかなリズム",
+          "price": "4,498万円",
+          "area": "65.77㎡",
+          "madori": "3LDK",
+          "traffic": "千歳烏山駅徒歩12分",
+          "location": "世田谷区給田"
         },
         {
-          "id": "OjffZhbwgqo",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA/%E3%82%8F%E3%81%8C%E5%AE%B6%E3%81%AB%E5%B1%8A%E3%81%8F%E8%B4%88%E3%82%8A%E3%82%82%E3%81%AE",
-          "name": "わが家に届く贈りもの",
-          "price": "7,880万円",
-          "area": "80.64㎡",
+          "id": "GoQE4bfFEfQ",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E6%9D%89%E4%B8%A6%E5%8C%BA/Navy-Nest",
+          "name": "Navy Nest",
+          "price": "6,780万円",
+          "area": "67.49㎡",
           "madori": "2LDK",
-          "traffic": "駒沢大学駅徒歩14分",
-          "location": "世田谷区野沢"
+          "traffic": "荻窪駅徒歩5分",
+          "location": "杉並区上荻"
+        },
+        {
+          "id": "oKlB3tx1ABQ",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E5%B0%8F%E5%B9%B3%E5%B8%82/%E6%AC%A1%E3%81%AF%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E8%A8%AD%E8%A8%88%E5%9B%B3%E3%81%A7",
+          "name": "次はあなたの設計図で",
+          "price": "4,780万円",
+          "area": "104.31㎡",
+          "madori": "3LDK",
+          "traffic": "武蔵小金井駅バス14分徒歩4分",
+          "location": "小平市上水南町"
         }
       ],
       "all_listings": [
+        {
+          "id": "EV1V4OodPMc",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA/%E5%81%A5%E3%82%84%E3%81%8B%E3%81%AA%E3%83%AA%E3%82%BA%E3%83%A0",
+          "name": "健やかなリズム",
+          "price": "4,498万円",
+          "area": "65.77㎡",
+          "madori": "3LDK",
+          "traffic": "千歳烏山駅徒歩12分",
+          "location": "世田谷区給田"
+        },
+        {
+          "id": "GoQE4bfFEfQ",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E6%9D%89%E4%B8%A6%E5%8C%BA/Navy-Nest",
+          "name": "Navy Nest",
+          "price": "6,780万円",
+          "area": "67.49㎡",
+          "madori": "2LDK",
+          "traffic": "荻窪駅徒歩5分",
+          "location": "杉並区上荻"
+        },
+        {
+          "id": "oKlB3tx1ABQ",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E5%B0%8F%E5%B9%B3%E5%B8%82/%E6%AC%A1%E3%81%AF%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E8%A8%AD%E8%A8%88%E5%9B%B3%E3%81%A7",
+          "name": "次はあなたの設計図で",
+          "price": "4,780万円",
+          "area": "104.31㎡",
+          "madori": "3LDK",
+          "traffic": "武蔵小金井駅バス14分徒歩4分",
+          "location": "小平市上水南町"
+        },
         {
           "id": "K4p7jdcaiEU",
           "url": "https://cowcamo.jp/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C/%E6%A8%AA%E6%B5%9C%E5%B8%82%E6%B8%AF%E5%8C%97%E5%8C%BA/%E3%81%93%E3%81%86%E3%81%84%E3%81%86%E3%81%AE%E3%81%8C%E3%81%84%E3%81%84%E3%81%AE",
@@ -428,29 +468,12 @@
           "madori": "3LDK",
           "traffic": "大島駅徒歩9分",
           "location": "江東区大島"
-        },
-        {
-          "id": "yC4dBR5tqJQ",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E5%93%81%E5%B7%9D%E5%8C%BA/%E3%83%8F%E3%82%B7%E3%82%B4%E5%95%86%E5%BA%97%E8%A1%97%E3%81%AE%E3%82%B9%E3%82%B9%E3%83%A1",
-          "name": "ハシゴ商店街のススメ",
-          "price": "7,980万円",
-          "area": "70.20㎡",
-          "madori": "2LDK+DEN",
-          "traffic": "武蔵小山駅徒歩7分",
-          "location": "品川区荏原"
-        },
-        {
-          "id": "zJ9bGmi1Ym8",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E6%B1%9F%E6%9D%B1%E5%8C%BA/%E6%9A%AE%E3%82%89%E3%81%97%E3%81%AE%E3%83%94%E3%83%BC%E3%82%B9",
-          "name": "暮らしのピース",
-          "price": "4,690万円",
-          "area": "59.08㎡",
-          "madori": "3LDK",
-          "traffic": "西大島駅徒歩12分",
-          "location": "江東区北砂"
         }
       ],
       "ids": [
+        "EV1V4OodPMc",
+        "GoQE4bfFEfQ",
+        "oKlB3tx1ABQ",
         "K4p7jdcaiEU",
         "OjffZhbwgqo",
         "66hfSkqY6Zw",
@@ -461,9 +484,7 @@
         "smgj7UTOlE4",
         "FbMaRGeSIuw",
         "Pzl96kZgHwA",
-        "0ke5MYkW3nI",
-        "yC4dBR5tqJQ",
-        "zJ9bGmi1Ym8"
+        "0ke5MYkW3nI"
       ]
     },
     {
@@ -471,10 +492,41 @@
       "description": "東京・神奈川 売買物件（〜9000万・50㎡以上）",
       "url": "https://www.realtokyoestate.co.jp/estate_search.php?mode=key&type%5B%5D=2&building_area_from=50",
       "extract": "rte",
-      "status": "unchanged",
-      "checked_at": "2026-12-09T17:39:33",
-      "new_listings": [],
+      "status": "changed",
+      "checked_at": "2026-12-10T21:08:54",
+      "new_listings": [
+        {
+          "id": "27269",
+          "url": "https://www.realtokyoestate.co.jp/estate.php?n=27269",
+          "name": "景色を切り取る、窓の家",
+          "price": "9,000万円",
+          "area": "53.3㎡",
+          "madori": "",
+          "traffic": "西武池袋線「椎名町」駅 徒歩6分",
+          "location": "豊島区南長崎"
+        },
+        {
+          "id": "27558",
+          "url": "https://www.realtokyoestate.co.jp/estate.php?n=27558",
+          "name": "マキシマリストの回答",
+          "price": "4,920万円",
+          "area": "74.48㎡",
+          "madori": "",
+          "traffic": "京王線「調布」駅 徒歩14分",
+          "location": "調布市富士見町"
+        }
+      ],
       "all_listings": [
+        {
+          "id": "27269",
+          "url": "https://www.realtokyoestate.co.jp/estate.php?n=27269",
+          "name": "景色を切り取る、窓の家",
+          "price": "9,000万円",
+          "area": "53.3㎡",
+          "madori": "",
+          "traffic": "西武池袋線「椎名町」駅 徒歩6分",
+          "location": "豊島区南長崎"
+        },
         {
           "id": "28189",
           "url": "https://www.realtokyoestate.co.jp/estate.php?n=28189",
@@ -564,9 +616,20 @@
           "madori": "",
           "traffic": "京王線「仙川」駅 徒歩9分",
           "location": "調布市若葉町"
+        },
+        {
+          "id": "27558",
+          "url": "https://www.realtokyoestate.co.jp/estate.php?n=27558",
+          "name": "マキシマリストの回答",
+          "price": "4,920万円",
+          "area": "74.48㎡",
+          "madori": "",
+          "traffic": "京王線「調布」駅 徒歩14分",
+          "location": "調布市富士見町"
         }
       ],
       "ids": [
+        "27269",
         "28189",
         "27674",
         "27308",
@@ -575,7 +638,8 @@
         "28006",
         "26511",
         "27935",
-        "27898"
+        "27898",
+        "27558"
       ]
     },
     {
@@ -584,7 +648,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sa_yokohama/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-09T17:39:33",
+      "checked_at": "2026-12-10T21:08:54",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -595,7 +659,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-09T17:39:33",
+      "checked_at": "2026-12-10T21:08:54",
       "new_listings": [],
       "all_listings": [
         {
