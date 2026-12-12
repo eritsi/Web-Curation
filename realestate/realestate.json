@@ -1,25 +1,14 @@
 {
-  "generated_at": "2026-12-11T21:53:25",
+  "generated_at": "2026-12-12T22:00:40",
   "sites": [
     {
       "name": "Global Base (Renocolle)",
       "description": "リノベーション済み中古マンション（〜9000万・50〜80㎡）",
       "url": "https://www.globalbase.jp/renocolle/obje/tab.php?tg2=other&madori=&moyori=&price_low=&price_high=9000&senyu_area_low=50&senyu_area_high=80",
       "extract": "globalbase",
-      "status": "changed",
-      "checked_at": "2026-12-11T21:53:25",
-      "new_listings": [
-        {
-          "id": "5608",
-          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5608",
-          "name": "葛西住宅",
-          "price": "4,680万円",
-          "area": "59.80㎡",
-          "madori": "3LDK",
-          "traffic": "東京メトロ東西線『西葛西』駅徒歩7分",
-          "location": "東京都江戸川区中葛西5-2-7"
-        }
-      ],
+      "status": "unchanged",
+      "checked_at": "2026-12-12T22:00:40",
+      "new_listings": [],
       "all_listings": [
         {
           "id": "5608",
@@ -306,7 +295,7 @@
       "url": "https://www.meiwajisyo.co.jp/chukai/buy/sch/renovation_list.php",
       "extract": "meiwa",
       "status": "unchanged",
-      "checked_at": "2026-12-11T21:53:25",
+      "checked_at": "2026-12-12T22:00:40",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -316,30 +305,9 @@
       "description": "リノベ中古マンション（東京・神奈川・〜9000万・50㎡以上）",
       "url": "https://cowcamo.jp/update",
       "extract": "cowcamo",
-      "status": "changed",
-      "checked_at": "2026-12-11T21:53:25",
-      "new_listings": [
-        {
-          "id": "AFQivvJu4Nk",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E5%A2%A8%E7%94%B0%E5%8C%BA/UrbanBlue",
-          "name": "Urban Blue",
-          "price": "5,980万円",
-          "area": "51.14㎡",
-          "madori": "1LDK",
-          "traffic": "錦糸町駅徒歩8分",
-          "location": "墨田区江東橋"
-        },
-        {
-          "id": "3TW13cnMpSM",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E6%9D%BF%E6%A9%8B%E5%8C%BA/%E4%BA%BA%E9%AD%9A%E3%81%AE%E9%B1%97%E3%81%8C%E5%AE%BF%E3%82%8B%E5%A0%B4%E6%89%80",
-          "name": "人魚の鱗が宿る場所",
-          "price": "5,880万円(改装前価格)",
-          "area": "68.94㎡",
-          "madori": "2LDK",
-          "traffic": "ときわ台駅徒歩11分",
-          "location": "板橋区東新町"
-        }
-      ],
+      "status": "unchanged",
+      "checked_at": "2026-12-12T22:00:40",
+      "new_listings": [],
       "all_listings": [
         {
           "id": "AFQivvJu4Nk",
@@ -483,7 +451,7 @@
       "url": "https://www.realtokyoestate.co.jp/estate_search.php?mode=key&type%5B%5D=2&building_area_from=50",
       "extract": "rte",
       "status": "unchanged",
-      "checked_at": "2026-12-11T21:53:25",
+      "checked_at": "2026-12-12T22:00:40",
       "new_listings": [],
       "all_listings": [
         {
@@ -617,7 +585,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sa_yokohama/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-11T21:53:25",
+      "checked_at": "2026-12-12T22:00:40",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -628,7 +596,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-11T21:53:25",
+      "checked_at": "2026-12-12T22:00:40",
       "new_listings": [],
       "all_listings": [
         {
