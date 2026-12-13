@@ -1,15 +1,36 @@
 {
-  "generated_at": "2026-12-12T22:00:40",
+  "generated_at": "2026-12-13T19:53:33",
   "sites": [
     {
       "name": "Global Base (Renocolle)",
       "description": "リノベーション済み中古マンション（〜9000万・50〜80㎡）",
       "url": "https://www.globalbase.jp/renocolle/obje/tab.php?tg2=other&madori=&moyori=&price_low=&price_high=9000&senyu_area_low=50&senyu_area_high=80",
       "extract": "globalbase",
-      "status": "unchanged",
-      "checked_at": "2026-12-12T22:00:40",
-      "new_listings": [],
+      "status": "changed",
+      "checked_at": "2026-12-13T19:53:33",
+      "new_listings": [
+        {
+          "id": "5628",
+          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5628",
+          "name": "メゾン・リバーサイド4号棟",
+          "price": "5,980万円",
+          "area": "78.04㎡",
+          "madori": "3LDK+2WIC",
+          "traffic": "都営新宿線『東大島』駅徒歩2分",
+          "location": "東京都江戸川区小松川1-5-4"
+        }
+      ],
       "all_listings": [
+        {
+          "id": "5628",
+          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5628",
+          "name": "メゾン・リバーサイド4号棟",
+          "price": "5,980万円",
+          "area": "78.04㎡",
+          "madori": "3LDK+2WIC",
+          "traffic": "都営新宿線『東大島』駅徒歩2分",
+          "location": "東京都江戸川区小松川1-5-4"
+        },
         {
           "id": "5608",
           "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5608",
@@ -19,6 +40,16 @@
           "madori": "3LDK",
           "traffic": "東京メトロ東西線『西葛西』駅徒歩7分",
           "location": "東京都江戸川区中葛西5-2-7"
+        },
+        {
+          "id": "5581",
+          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5581",
+          "name": "シティコープ清新16号棟",
+          "price": "6,180万円",
+          "area": "76.18㎡",
+          "madori": "3LDK+WIC",
+          "traffic": "東京メトロ東西線『西葛西』駅徒歩10分",
+          "location": "東京都江戸川区清新町1-4-16"
         },
         {
           "id": "5484",
@@ -79,16 +110,6 @@
           "madori": "3LDK+SIC",
           "traffic": "東京スカイツリーライン『竹ノ塚』駅徒歩5分",
           "location": "東京都足立区竹の塚1-36-7"
-        },
-        {
-          "id": "5581",
-          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5581",
-          "name": "シティコープ清新16号棟",
-          "price": "6,180万円",
-          "area": "76.18㎡",
-          "madori": "3LDK+WIC",
-          "traffic": "東京メトロ東西線『西葛西』駅徒歩10分",
-          "location": "東京都江戸川区清新町1-4-16"
         },
         {
           "id": "5582",
@@ -249,27 +270,18 @@
           "madori": "2SLDK+WIC",
           "traffic": "JR京浜東北線・JR根岸線『関内』駅徒歩5分",
           "location": "神奈川県横浜市中区扇町2-6-1"
-        },
-        {
-          "id": "5497",
-          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5497",
-          "name": "ウィスティリアヒルズ戸塚",
-          "price": "5,290万円",
-          "area": "68.79㎡",
-          "madori": "3LDK",
-          "traffic": "JR東海道本線・JR湘南新宿ライン",
-          "location": "神奈川県横浜市戸塚区吉田町1380‐1"
         }
       ],
       "ids": [
+        "5628",
         "5608",
+        "5581",
         "5484",
         "5592",
         "5544",
         "5572",
         "5576",
         "5574",
-        "5581",
         "5582",
         "5606",
         "5509",
@@ -285,8 +297,7 @@
         "5570",
         "5583",
         "5557",
-        "5560",
-        "5497"
+        "5560"
       ]
     },
     {
@@ -295,7 +306,7 @@
       "url": "https://www.meiwajisyo.co.jp/chukai/buy/sch/renovation_list.php",
       "extract": "meiwa",
       "status": "unchanged",
-      "checked_at": "2026-12-12T22:00:40",
+      "checked_at": "2026-12-13T19:53:33",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -306,7 +317,7 @@
       "url": "https://cowcamo.jp/update",
       "extract": "cowcamo",
       "status": "unchanged",
-      "checked_at": "2026-12-12T22:00:40",
+      "checked_at": "2026-12-13T19:53:33",
       "new_listings": [],
       "all_listings": [
         {
@@ -451,7 +462,7 @@
       "url": "https://www.realtokyoestate.co.jp/estate_search.php?mode=key&type%5B%5D=2&building_area_from=50",
       "extract": "rte",
       "status": "unchanged",
-      "checked_at": "2026-12-12T22:00:40",
+      "checked_at": "2026-12-13T19:53:33",
       "new_listings": [],
       "all_listings": [
         {
@@ -538,7 +549,7 @@
           "id": "27935",
           "url": "https://www.realtokyoestate.co.jp/estate.php?n=27935",
           "name": "変容する暮らし",
-          "price": "5,980万円",
+          "price": "5,780万円",
           "area": "55.89㎡",
           "madori": "",
           "traffic": "東西線「早稲田」駅 徒歩3分",
@@ -585,7 +596,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sa_yokohama/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-12T22:00:40",
+      "checked_at": "2026-12-13T19:53:33",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -596,7 +607,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-12T22:00:40",
+      "checked_at": "2026-12-13T19:53:33",
       "new_listings": [],
       "all_listings": [
         {
@@ -645,7 +656,7 @@
           "name": "ライオンズマンション鶴巻温泉",
           "price": "1500万円",
           "area": "72.37m2",
-          "madori": "3DK",
+          "madori": "4DK",
           "traffic": "小田急小田原線「鶴巻温泉」徒歩1分",
           "location": "神奈川県秦野市鶴巻北２"
         },
