@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:37:50",
+  "generated_at": "2026-12-17T12:57:15",
   "sites": [
     {
       "name": "Global Base (Renocolle)",
@@ -7,7 +7,7 @@
       "url": "https://www.globalbase.jp/renocolle/obje/tab.php?tg2=other&madori=&moyori=&price_low=&price_high=9000&senyu_area_low=50&senyu_area_high=80",
       "extract": "globalbase",
       "status": "unchanged",
-      "checked_at": "2026-12-16T19:37:50",
+      "checked_at": "2026-12-17T12:57:15",
       "new_listings": [],
       "all_listings": [
         {
@@ -317,7 +317,7 @@
       "url": "https://www.meiwajisyo.co.jp/chukai/buy/sch/renovation_list.php",
       "extract": "meiwa",
       "status": "unchanged",
-      "checked_at": "2026-12-16T19:37:50",
+      "checked_at": "2026-12-17T12:57:15",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -328,30 +328,30 @@
       "url": "https://cowcamo.jp/update",
       "extract": "cowcamo",
       "status": "changed",
-      "checked_at": "2026-12-16T19:37:50",
+      "checked_at": "2026-12-17T12:57:15",
       "new_listings": [
         {
-          "id": "ppbh0DoEcyo",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E6%AD%A6%E8%94%B5%E9%87%8E%E5%B8%82/%E7%AD%94%E3%81%88%E3%81%AF%E7%A9%BA%E3%81%AB%E3%81%82%E3%82%8B",
-          "name": "答えは空にある",
-          "price": "5,298万円",
-          "area": "50.78㎡",
+          "id": "lRoYUglWStM",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E5%A4%A7%E7%94%B0%E5%8C%BA/%E8%A7%92%E3%81%8C%E3%81%A8%E3%82%8C%E3%82%8B%E3%82%8F%E3%81%8C%E5%AE%B6",
+          "name": "角がとれるわが家",
+          "price": "4,980万円",
+          "area": "57.06㎡",
           "madori": "2LDK",
-          "traffic": "吉祥寺駅徒歩5分",
-          "location": "武蔵野市吉祥寺本町"
-        },
-        {
-          "id": "GDcPnDdWdrs",
-          "url": "https://cowcamo.jp/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C/%E6%A8%AA%E6%B5%9C%E5%B8%82%E6%B8%AF%E5%8C%97%E5%8C%BA/%E6%9C%AA%E6%94%B9%E8%A3%85%E8%B2%A9%E5%A3%B2in%E8%8F%8A%E5%90%8D",
-          "name": "未改装販売 in 菊名",
-          "price": "8,990万円(改装前価格)",
-          "area": "142.25㎡",
-          "madori": "3LDK",
-          "traffic": "菊名駅徒歩4分",
-          "location": "横浜市港北区大豆戸町"
+          "traffic": "大森町駅徒歩7分",
+          "location": "大田区大森西"
         }
       ],
       "all_listings": [
+        {
+          "id": "lRoYUglWStM",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E5%A4%A7%E7%94%B0%E5%8C%BA/%E8%A7%92%E3%81%8C%E3%81%A8%E3%82%8C%E3%82%8B%E3%82%8F%E3%81%8C%E5%AE%B6",
+          "name": "角がとれるわが家",
+          "price": "4,980万円",
+          "area": "57.06㎡",
+          "madori": "2LDK",
+          "traffic": "大森町駅徒歩7分",
+          "location": "大田区大森西"
+        },
         {
           "id": "ppbh0DoEcyo",
           "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E6%AD%A6%E8%94%B5%E9%87%8E%E5%B8%82/%E7%AD%94%E3%81%88%E3%81%AF%E7%A9%BA%E3%81%AB%E3%81%82%E3%82%8B",
@@ -444,6 +444,7 @@
         }
       ],
       "ids": [
+        "lRoYUglWStM",
         "ppbh0DoEcyo",
         "GDcPnDdWdrs",
         "AFQivvJu4Nk",
@@ -461,7 +462,7 @@
       "url": "https://www.realtokyoestate.co.jp/estate_search.php?mode=key&type%5B%5D=2&building_area_from=50",
       "extract": "rte",
       "status": "unchanged",
-      "checked_at": "2026-12-16T19:37:50",
+      "checked_at": "2026-12-17T12:57:15",
       "new_listings": [],
       "all_listings": [
         {
@@ -563,16 +564,6 @@
           "madori": "",
           "traffic": "東西線「早稲田」駅 徒歩3分",
           "location": "新宿区喜久井町"
-        },
-        {
-          "id": "27898",
-          "url": "https://www.realtokyoestate.co.jp/estate.php?n=27898",
-          "name": "おだやかに暮らす家",
-          "price": "6,480万円",
-          "area": "74.67㎡",
-          "madori": "",
-          "traffic": "京王線「仙川」駅 徒歩9分",
-          "location": "調布市若葉町"
         }
       ],
       "ids": [
@@ -585,8 +576,7 @@
         "28063",
         "28006",
         "26511",
-        "27935",
-        "27898"
+        "27935"
       ]
     },
     {
@@ -595,7 +585,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sa_yokohama/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-16T19:37:50",
+      "checked_at": "2026-12-17T12:57:15",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -606,7 +596,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-16T19:37:50",
+      "checked_at": "2026-12-17T12:57:15",
       "new_listings": [],
       "all_listings": [
         {
