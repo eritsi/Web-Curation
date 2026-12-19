@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:17:37",
+  "generated_at": "2026-12-19T12:11:16",
   "sites": [
     {
       "name": "Global Base (Renocolle)",
@@ -7,20 +7,30 @@
       "url": "https://www.globalbase.jp/renocolle/obje/tab.php?tg2=other&madori=&moyori=&price_low=&price_high=9000&senyu_area_low=50&senyu_area_high=80",
       "extract": "globalbase",
       "status": "changed",
-      "checked_at": "2026-12-18T12:17:37",
+      "checked_at": "2026-12-19T12:11:16",
       "new_listings": [
         {
-          "id": "5562",
-          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5562",
-          "name": "アルファホームズ西巣鴨",
-          "price": "6,980万円",
-          "area": "55.68㎡",
-          "madori": "2LDK",
-          "traffic": "都営三田線『西巣鴨』駅徒歩6分",
-          "location": "東京都北区滝野川1-89-7"
+          "id": "5632",
+          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5632",
+          "name": "シティホームズ東戸塚",
+          "price": "4,380万円",
+          "area": "57.90㎡",
+          "madori": "3LDK",
+          "traffic": "JR湘南新宿ライン・JR横須賀線『東戸塚』駅徒歩8分",
+          "location": "神奈川県横浜市戸塚区品濃町532-2"
         }
       ],
       "all_listings": [
+        {
+          "id": "5632",
+          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5632",
+          "name": "シティホームズ東戸塚",
+          "price": "4,380万円",
+          "area": "57.90㎡",
+          "madori": "3LDK",
+          "traffic": "JR湘南新宿ライン・JR横須賀線『東戸塚』駅徒歩8分",
+          "location": "神奈川県横浜市戸塚区品濃町532-2"
+        },
         {
           "id": "5562",
           "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5562",
@@ -72,6 +82,16 @@
           "location": "東京都板橋区前野町1-2-7"
         },
         {
+          "id": "5581",
+          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5581",
+          "name": "シティコープ清新16号棟",
+          "price": "6,180万円",
+          "area": "76.18㎡",
+          "madori": "3LDK+WIC",
+          "traffic": "東京メトロ東西線『西葛西』駅徒歩10分",
+          "location": "東京都江戸川区清新町1-4-16"
+        },
+        {
           "id": "5488",
           "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5488",
           "name": "プラハ東京八丁堀",
@@ -90,16 +110,6 @@
           "madori": "2LDK",
           "traffic": "東急田園都市線『たまプラーザ』駅徒歩8分",
           "location": "神奈川県横浜市青葉区美しが丘2-10-3"
-        },
-        {
-          "id": "5581",
-          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5581",
-          "name": "シティコープ清新16号棟",
-          "price": "6,180万円",
-          "area": "76.18㎡",
-          "madori": "3LDK+WIC",
-          "traffic": "東京メトロ東西線『西葛西』駅徒歩10分",
-          "location": "東京都江戸川区清新町1-4-16"
         },
         {
           "id": "5570",
@@ -303,14 +313,15 @@
         }
       ],
       "ids": [
+        "5632",
         "5562",
         "5608",
         "5628",
         "5578",
         "5577",
+        "5581",
         "5488",
         "5499",
-        "5581",
         "5570",
         "5509",
         "5592",
@@ -339,7 +350,7 @@
       "url": "https://www.meiwajisyo.co.jp/chukai/buy/sch/renovation_list.php",
       "extract": "meiwa",
       "status": "unchanged",
-      "checked_at": "2026-12-18T12:17:37",
+      "checked_at": "2026-12-19T12:11:16",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -350,20 +361,70 @@
       "url": "https://cowcamo.jp/update",
       "extract": "cowcamo",
       "status": "changed",
-      "checked_at": "2026-12-18T12:17:37",
+      "checked_at": "2026-12-19T12:11:16",
       "new_listings": [
         {
-          "id": "gMt5ZEdikzg",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA/%E6%A0%84%E5%85%89%E3%81%AF%E7%B5%82%E3%82%8F%E3%82%89%E3%81%AA%E3%81%84",
-          "name": "栄光は終わらない",
-          "price": "6,980万円",
-          "area": "54.02㎡",
-          "madori": "2LDK",
-          "traffic": "代田橋駅徒歩3分",
-          "location": "世田谷区大原"
+          "id": "s3NoLgyVOrI",
+          "url": "https://cowcamo.jp/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C/%E6%A8%AA%E6%B5%9C%E5%B8%82%E6%B8%AF%E5%8C%97%E5%8C%BA/%E5%9D%82%E3%81%AE%E4%B8%8A%E3%81%AE%E7%99%BD",
+          "name": "坂の上の白",
+          "price": "4,980万円",
+          "area": "71.48㎡",
+          "madori": "3LDK",
+          "traffic": "菊名駅徒歩8分",
+          "location": "横浜市港北区大豆戸町"
+        },
+        {
+          "id": "kgE90a0RYZQ",
+          "url": "https://cowcamo.jp/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C/%E6%A8%AA%E6%B5%9C%E5%B8%82%E6%B8%AF%E5%8C%97%E5%8C%BA/%E7%99%BD%E6%A5%BD%E6%97%A5%E5%92%8C",
+          "name": "白楽日和",
+          "price": "5,490万円",
+          "area": "69.05㎡",
+          "madori": "3LDK",
+          "traffic": "白楽駅徒歩5分",
+          "location": "横浜市港北区篠原台町"
+        },
+        {
+          "id": "S2d7pp2zbsg",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E6%B1%9F%E6%88%B8%E5%B7%9D%E5%8C%BA/%E5%86%85%E3%81%A8%E5%A4%96%E3%81%8C%E6%BA%B6%E3%81%91%E3%82%8B100%E3%8E%A1",
+          "name": "内と外が溶ける100㎡",
+          "price": "8,380万円",
+          "area": "100.73㎡",
+          "madori": "1LDK",
+          "traffic": "葛西駅徒歩9分",
+          "location": "江戸川区中葛西"
         }
       ],
       "all_listings": [
+        {
+          "id": "s3NoLgyVOrI",
+          "url": "https://cowcamo.jp/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C/%E6%A8%AA%E6%B5%9C%E5%B8%82%E6%B8%AF%E5%8C%97%E5%8C%BA/%E5%9D%82%E3%81%AE%E4%B8%8A%E3%81%AE%E7%99%BD",
+          "name": "坂の上の白",
+          "price": "4,980万円",
+          "area": "71.48㎡",
+          "madori": "3LDK",
+          "traffic": "菊名駅徒歩8分",
+          "location": "横浜市港北区大豆戸町"
+        },
+        {
+          "id": "kgE90a0RYZQ",
+          "url": "https://cowcamo.jp/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C/%E6%A8%AA%E6%B5%9C%E5%B8%82%E6%B8%AF%E5%8C%97%E5%8C%BA/%E7%99%BD%E6%A5%BD%E6%97%A5%E5%92%8C",
+          "name": "白楽日和",
+          "price": "5,490万円",
+          "area": "69.05㎡",
+          "madori": "3LDK",
+          "traffic": "白楽駅徒歩5分",
+          "location": "横浜市港北区篠原台町"
+        },
+        {
+          "id": "S2d7pp2zbsg",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E6%B1%9F%E6%88%B8%E5%B7%9D%E5%8C%BA/%E5%86%85%E3%81%A8%E5%A4%96%E3%81%8C%E6%BA%B6%E3%81%91%E3%82%8B100%E3%8E%A1",
+          "name": "内と外が溶ける100㎡",
+          "price": "8,380万円",
+          "area": "100.73㎡",
+          "madori": "1LDK",
+          "traffic": "葛西駅徒歩9分",
+          "location": "江戸川区中葛西"
+        },
         {
           "id": "gMt5ZEdikzg",
           "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA/%E6%A0%84%E5%85%89%E3%81%AF%E7%B5%82%E3%82%8F%E3%82%89%E3%81%AA%E3%81%84",
@@ -453,29 +514,12 @@
           "madori": "3LDK",
           "traffic": "武蔵小金井駅バス14分徒歩4分",
           "location": "小平市上水南町"
-        },
-        {
-          "id": "K4p7jdcaiEU",
-          "url": "https://cowcamo.jp/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C/%E6%A8%AA%E6%B5%9C%E5%B8%82%E6%B8%AF%E5%8C%97%E5%8C%BA/%E3%81%93%E3%81%86%E3%81%84%E3%81%86%E3%81%AE%E3%81%8C%E3%81%84%E3%81%84%E3%81%AE",
-          "name": "こういうのがいいの",
-          "price": "5,398万円",
-          "area": "85.07㎡",
-          "madori": "4LDK",
-          "traffic": "高田駅徒歩3分",
-          "location": "横浜市港北区高田東"
-        },
-        {
-          "id": "OjffZhbwgqo",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA/%E3%82%8F%E3%81%8C%E5%AE%B6%E3%81%AB%E5%B1%8A%E3%81%8F%E8%B4%88%E3%82%8A%E3%82%82%E3%81%AE",
-          "name": "わが家に届く贈りもの",
-          "price": "7,880万円",
-          "area": "80.64㎡",
-          "madori": "2LDK",
-          "traffic": "駒沢大学駅徒歩14分",
-          "location": "世田谷区野沢"
         }
       ],
       "ids": [
+        "s3NoLgyVOrI",
+        "kgE90a0RYZQ",
+        "S2d7pp2zbsg",
         "gMt5ZEdikzg",
         "lRoYUglWStM",
         "ppbh0DoEcyo",
@@ -484,9 +528,7 @@
         "3TW13cnMpSM",
         "EV1V4OodPMc",
         "GoQE4bfFEfQ",
-        "oKlB3tx1ABQ",
-        "K4p7jdcaiEU",
-        "OjffZhbwgqo"
+        "oKlB3tx1ABQ"
       ]
     },
     {
@@ -495,7 +537,7 @@
       "url": "https://www.realtokyoestate.co.jp/estate_search.php?mode=key&type%5B%5D=2&building_area_from=50",
       "extract": "rte",
       "status": "unchanged",
-      "checked_at": "2026-12-18T12:17:37",
+      "checked_at": "2026-12-19T12:11:16",
       "new_listings": [],
       "all_listings": [
         {
@@ -618,7 +660,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sa_yokohama/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-18T12:17:37",
+      "checked_at": "2026-12-19T12:11:16",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -628,20 +670,9 @@
       "description": "鶴巻温泉駅徒歩5分以内（〜9000万・50㎡以上）",
       "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
-      "status": "changed",
-      "checked_at": "2026-12-18T12:17:37",
-      "new_listings": [
-        {
-          "id": "22438205",
-          "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/nc_22438205/",
-          "name": "鶴巻温泉サマリヤマンション",
-          "price": "1480万円",
-          "area": "78.48m2",
-          "madori": "3LDK",
-          "traffic": "小田急小田原線「鶴巻温泉」徒歩5分",
-          "location": "神奈川県秦野市鶴巻北１"
-        }
-      ],
+      "status": "unchanged",
+      "checked_at": "2026-12-19T12:11:16",
+      "new_listings": [],
       "all_listings": [
         {
           "id": "21321790",
