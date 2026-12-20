@@ -1,25 +1,14 @@
 {
-  "generated_at": "2026-12-19T12:11:16",
+  "generated_at": "2026-12-20T11:54:19",
   "sites": [
     {
       "name": "Global Base (Renocolle)",
       "description": "リノベーション済み中古マンション（〜9000万・50〜80㎡）",
       "url": "https://www.globalbase.jp/renocolle/obje/tab.php?tg2=other&madori=&moyori=&price_low=&price_high=9000&senyu_area_low=50&senyu_area_high=80",
       "extract": "globalbase",
-      "status": "changed",
-      "checked_at": "2026-12-19T12:11:16",
-      "new_listings": [
-        {
-          "id": "5632",
-          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5632",
-          "name": "シティホームズ東戸塚",
-          "price": "4,380万円",
-          "area": "57.90㎡",
-          "madori": "3LDK",
-          "traffic": "JR湘南新宿ライン・JR横須賀線『東戸塚』駅徒歩8分",
-          "location": "神奈川県横浜市戸塚区品濃町532-2"
-        }
-      ],
+      "status": "unchanged",
+      "checked_at": "2026-12-20T11:54:19",
+      "new_listings": [],
       "all_listings": [
         {
           "id": "5632",
@@ -350,7 +339,7 @@
       "url": "https://www.meiwajisyo.co.jp/chukai/buy/sch/renovation_list.php",
       "extract": "meiwa",
       "status": "unchanged",
-      "checked_at": "2026-12-19T12:11:16",
+      "checked_at": "2026-12-20T11:54:19",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -360,40 +349,9 @@
       "description": "リノベ中古マンション（東京・神奈川・〜9000万・50㎡以上）",
       "url": "https://cowcamo.jp/update",
       "extract": "cowcamo",
-      "status": "changed",
-      "checked_at": "2026-12-19T12:11:16",
-      "new_listings": [
-        {
-          "id": "s3NoLgyVOrI",
-          "url": "https://cowcamo.jp/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C/%E6%A8%AA%E6%B5%9C%E5%B8%82%E6%B8%AF%E5%8C%97%E5%8C%BA/%E5%9D%82%E3%81%AE%E4%B8%8A%E3%81%AE%E7%99%BD",
-          "name": "坂の上の白",
-          "price": "4,980万円",
-          "area": "71.48㎡",
-          "madori": "3LDK",
-          "traffic": "菊名駅徒歩8分",
-          "location": "横浜市港北区大豆戸町"
-        },
-        {
-          "id": "kgE90a0RYZQ",
-          "url": "https://cowcamo.jp/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C/%E6%A8%AA%E6%B5%9C%E5%B8%82%E6%B8%AF%E5%8C%97%E5%8C%BA/%E7%99%BD%E6%A5%BD%E6%97%A5%E5%92%8C",
-          "name": "白楽日和",
-          "price": "5,490万円",
-          "area": "69.05㎡",
-          "madori": "3LDK",
-          "traffic": "白楽駅徒歩5分",
-          "location": "横浜市港北区篠原台町"
-        },
-        {
-          "id": "S2d7pp2zbsg",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E6%B1%9F%E6%88%B8%E5%B7%9D%E5%8C%BA/%E5%86%85%E3%81%A8%E5%A4%96%E3%81%8C%E6%BA%B6%E3%81%91%E3%82%8B100%E3%8E%A1",
-          "name": "内と外が溶ける100㎡",
-          "price": "8,380万円",
-          "area": "100.73㎡",
-          "madori": "1LDK",
-          "traffic": "葛西駅徒歩9分",
-          "location": "江戸川区中葛西"
-        }
-      ],
+      "status": "unchanged",
+      "checked_at": "2026-12-20T11:54:19",
+      "new_listings": [],
       "all_listings": [
         {
           "id": "s3NoLgyVOrI",
@@ -537,7 +495,7 @@
       "url": "https://www.realtokyoestate.co.jp/estate_search.php?mode=key&type%5B%5D=2&building_area_from=50",
       "extract": "rte",
       "status": "unchanged",
-      "checked_at": "2026-12-19T12:11:16",
+      "checked_at": "2026-12-20T11:54:19",
       "new_listings": [],
       "all_listings": [
         {
@@ -660,7 +618,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sa_yokohama/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-19T12:11:16",
+      "checked_at": "2026-12-20T11:54:19",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -671,7 +629,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-19T12:11:16",
+      "checked_at": "2026-12-20T11:54:19",
       "new_listings": [],
       "all_listings": [
         {
