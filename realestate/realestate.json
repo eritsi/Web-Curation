@@ -1,15 +1,36 @@
 {
-  "generated_at": "2026-12-20T11:54:19",
+  "generated_at": "2026-12-21T12:13:24",
   "sites": [
     {
       "name": "Global Base (Renocolle)",
       "description": "リノベーション済み中古マンション（〜9000万・50〜80㎡）",
       "url": "https://www.globalbase.jp/renocolle/obje/tab.php?tg2=other&madori=&moyori=&price_low=&price_high=9000&senyu_area_low=50&senyu_area_high=80",
       "extract": "globalbase",
-      "status": "unchanged",
-      "checked_at": "2026-12-20T11:54:19",
-      "new_listings": [],
+      "status": "changed",
+      "checked_at": "2026-12-21T12:13:24",
+      "new_listings": [
+        {
+          "id": "5609",
+          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5609",
+          "name": "南千住スカイハイツ",
+          "price": "5,980万円",
+          "area": "61.60㎡",
+          "madori": "3LDK",
+          "traffic": "東京メトロ日比谷線・JR常磐線・つくばエクスプレス『南千住』駅徒歩5分",
+          "location": "東京都荒川区南千住7-24-24"
+        }
+      ],
       "all_listings": [
+        {
+          "id": "5609",
+          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5609",
+          "name": "南千住スカイハイツ",
+          "price": "5,980万円",
+          "area": "61.60㎡",
+          "madori": "3LDK",
+          "traffic": "東京メトロ日比谷線・JR常磐線・つくばエクスプレス『南千住』駅徒歩5分",
+          "location": "東京都荒川区南千住7-24-24"
+        },
         {
           "id": "5632",
           "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5632",
@@ -31,6 +52,26 @@
           "location": "東京都北区滝野川1-89-7"
         },
         {
+          "id": "5577",
+          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5577",
+          "name": "レーベンハイム常盤台八番館",
+          "price": "6,980万円",
+          "area": "66.25㎡",
+          "madori": "3LDK",
+          "traffic": "東武東上線『ときわ台』駅徒歩11分",
+          "location": "東京都板橋区前野町1-2-7"
+        },
+        {
+          "id": "5578",
+          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5578",
+          "name": "ローレルアイ本所吾妻橋",
+          "price": "8,990万円",
+          "area": "56.13㎡",
+          "madori": "2LDK+SIC",
+          "traffic": "都営浅草線『本所吾妻橋』駅徒歩3分",
+          "location": "東京都墨田区吾妻橋1-19-8"
+        },
+        {
           "id": "5608",
           "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5608",
           "name": "葛西住宅",
@@ -49,26 +90,6 @@
           "madori": "3LDK+2WIC",
           "traffic": "都営新宿線『東大島』駅徒歩2分",
           "location": "東京都江戸川区小松川1-5-4"
-        },
-        {
-          "id": "5578",
-          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5578",
-          "name": "ローレルアイ本所吾妻橋",
-          "price": "8,990万円価格改定",
-          "area": "56.13㎡",
-          "madori": "2LDK+SIC",
-          "traffic": "都営浅草線『本所吾妻橋』駅徒歩3分",
-          "location": "東京都墨田区吾妻橋1-19-8"
-        },
-        {
-          "id": "5577",
-          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5577",
-          "name": "レーベンハイム常盤台八番館",
-          "price": "6,980万円",
-          "area": "66.25㎡",
-          "madori": "3LDK",
-          "traffic": "東武東上線『ときわ台』駅徒歩11分",
-          "location": "東京都板橋区前野町1-2-7"
         },
         {
           "id": "5581",
@@ -104,7 +125,7 @@
           "id": "5570",
           "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5570",
           "name": "コスモ新小岩サウスビューコート",
-          "price": "5,990万円価格改定",
+          "price": "5,990万円",
           "area": "70.74㎡",
           "madori": "3LDK+2WIC",
           "traffic": "JR総武線・JR総武快速線『新小岩』駅徒歩13分",
@@ -234,7 +255,7 @@
           "id": "5439",
           "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5439",
           "name": "パークハイム桜新町",
-          "price": "5,490万円価格改定",
+          "price": "5,490万円",
           "area": "54.08㎡",
           "madori": "2LDK+WIC",
           "traffic": "東急田園都市線『桜新町』駅徒歩12分",
@@ -244,7 +265,7 @@
           "id": "5560",
           "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5560",
           "name": "クレストフォルム横浜関内",
-          "price": "6,590万円価格改定",
+          "price": "6,590万円",
           "area": "65.97㎡",
           "madori": "2SLDK+WIC",
           "traffic": "JR京浜東北線・JR根岸線『関内』駅徒歩5分",
@@ -302,12 +323,13 @@
         }
       ],
       "ids": [
+        "5609",
         "5632",
         "5562",
+        "5577",
+        "5578",
         "5608",
         "5628",
-        "5578",
-        "5577",
         "5581",
         "5488",
         "5499",
@@ -339,7 +361,7 @@
       "url": "https://www.meiwajisyo.co.jp/chukai/buy/sch/renovation_list.php",
       "extract": "meiwa",
       "status": "unchanged",
-      "checked_at": "2026-12-20T11:54:19",
+      "checked_at": "2026-12-21T12:13:24",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -350,7 +372,7 @@
       "url": "https://cowcamo.jp/update",
       "extract": "cowcamo",
       "status": "unchanged",
-      "checked_at": "2026-12-20T11:54:19",
+      "checked_at": "2026-12-21T12:13:24",
       "new_listings": [],
       "all_listings": [
         {
@@ -422,56 +444,6 @@
           "madori": "3LDK",
           "traffic": "菊名駅徒歩4分",
           "location": "横浜市港北区大豆戸町"
-        },
-        {
-          "id": "AFQivvJu4Nk",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E5%A2%A8%E7%94%B0%E5%8C%BA/UrbanBlue",
-          "name": "Urban Blue",
-          "price": "5,980万円",
-          "area": "51.14㎡",
-          "madori": "1LDK",
-          "traffic": "錦糸町駅徒歩8分",
-          "location": "墨田区江東橋"
-        },
-        {
-          "id": "3TW13cnMpSM",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E6%9D%BF%E6%A9%8B%E5%8C%BA/%E4%BA%BA%E9%AD%9A%E3%81%AE%E9%B1%97%E3%81%8C%E5%AE%BF%E3%82%8B%E5%A0%B4%E6%89%80",
-          "name": "人魚の鱗が宿る場所",
-          "price": "5,880万円(改装前価格)",
-          "area": "68.94㎡",
-          "madori": "2LDK",
-          "traffic": "ときわ台駅徒歩11分",
-          "location": "板橋区東新町"
-        },
-        {
-          "id": "EV1V4OodPMc",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA/%E5%81%A5%E3%82%84%E3%81%8B%E3%81%AA%E3%83%AA%E3%82%BA%E3%83%A0",
-          "name": "健やかなリズム",
-          "price": "4,498万円",
-          "area": "65.77㎡",
-          "madori": "3LDK",
-          "traffic": "千歳烏山駅徒歩12分",
-          "location": "世田谷区給田"
-        },
-        {
-          "id": "GoQE4bfFEfQ",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E6%9D%89%E4%B8%A6%E5%8C%BA/Navy-Nest",
-          "name": "Navy Nest",
-          "price": "6,780万円",
-          "area": "67.49㎡",
-          "madori": "2LDK",
-          "traffic": "荻窪駅徒歩5分",
-          "location": "杉並区上荻"
-        },
-        {
-          "id": "oKlB3tx1ABQ",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E5%B0%8F%E5%B9%B3%E5%B8%82/%E6%AC%A1%E3%81%AF%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E8%A8%AD%E8%A8%88%E5%9B%B3%E3%81%A7",
-          "name": "次はあなたの設計図で",
-          "price": "4,780万円",
-          "area": "104.31㎡",
-          "madori": "3LDK",
-          "traffic": "武蔵小金井駅バス14分徒歩4分",
-          "location": "小平市上水南町"
         }
       ],
       "ids": [
@@ -481,12 +453,7 @@
         "gMt5ZEdikzg",
         "lRoYUglWStM",
         "ppbh0DoEcyo",
-        "GDcPnDdWdrs",
-        "AFQivvJu4Nk",
-        "3TW13cnMpSM",
-        "EV1V4OodPMc",
-        "GoQE4bfFEfQ",
-        "oKlB3tx1ABQ"
+        "GDcPnDdWdrs"
       ]
     },
     {
@@ -495,7 +462,7 @@
       "url": "https://www.realtokyoestate.co.jp/estate_search.php?mode=key&type%5B%5D=2&building_area_from=50",
       "extract": "rte",
       "status": "unchanged",
-      "checked_at": "2026-12-20T11:54:19",
+      "checked_at": "2026-12-21T12:13:24",
       "new_listings": [],
       "all_listings": [
         {
@@ -618,7 +585,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sa_yokohama/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-20T11:54:19",
+      "checked_at": "2026-12-21T12:13:24",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -629,7 +596,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-20T11:54:19",
+      "checked_at": "2026-12-21T12:13:24",
       "new_listings": [],
       "all_listings": [
         {
@@ -650,16 +617,6 @@
           "area": "82.8m2",
           "madori": "3LDK",
           "traffic": "小田急小田原線「鶴巻温泉」徒歩4分",
-          "location": "神奈川県秦野市鶴巻北２"
-        },
-        {
-          "id": "20727433",
-          "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/nc_20727433/",
-          "name": "ライオンズマンション鶴巻温泉",
-          "price": "1180万円",
-          "area": "55.08m2",
-          "madori": "2DK",
-          "traffic": "小田急小田原線「鶴巻温泉」徒歩1分",
           "location": "神奈川県秦野市鶴巻北２"
         },
         {
@@ -716,7 +673,6 @@
       "ids": [
         "21321790",
         "22312986",
-        "20727433",
         "21298949",
         "22438205",
         "22310566",
