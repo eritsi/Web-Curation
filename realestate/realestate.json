@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:54:48",
+  "generated_at": "2026-12-23T13:05:20",
   "sites": [
     {
       "name": "Global Base (Renocolle)",
@@ -7,7 +7,7 @@
       "url": "https://www.globalbase.jp/renocolle/obje/tab.php?tg2=other&madori=&moyori=&price_low=&price_high=9000&senyu_area_low=50&senyu_area_high=80",
       "extract": "globalbase",
       "status": "unchanged",
-      "checked_at": "2026-12-22T13:54:48",
+      "checked_at": "2026-12-23T13:05:20",
       "new_listings": [],
       "all_listings": [
         {
@@ -349,29 +349,20 @@
       "description": "自社リノベ済みマンション（東京・神奈川・〜9000万・50㎡以上）",
       "url": "https://www.meiwajisyo.co.jp/chukai/buy/sch/renovation_list.php",
       "extract": "meiwa",
-      "status": "error",
-      "error": "Failed to perform, curl: (28) Operation timed out after 20000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-      "checked_at": "2026-12-22T13:54:48"
+      "status": "unchanged",
+      "checked_at": "2026-12-23T13:05:20",
+      "new_listings": [],
+      "all_listings": [],
+      "ids": []
     },
     {
       "name": "cowcamo 東京・神奈川 中古マンション",
       "description": "リノベ中古マンション（東京・神奈川・〜9000万・50㎡以上）",
       "url": "https://cowcamo.jp/update",
       "extract": "cowcamo",
-      "status": "changed",
-      "checked_at": "2026-12-22T13:54:48",
-      "new_listings": [
-        {
-          "id": "vR6uayZHfFs",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E6%96%B0%E5%AE%BF%E5%8C%BA/%E3%81%84%E3%81%A1%E3%81%B0%E3%82%93%E4%B8%8A%E3%81%AE%E8%87%AA%E7%94%B1",
-          "name": "いちばん上の自由",
-          "price": "4,980万円",
-          "area": "55.34㎡",
-          "madori": "1R",
-          "traffic": "曙橋駅徒歩4分",
-          "location": "新宿区荒木町"
-        }
-      ],
+      "status": "unchanged",
+      "checked_at": "2026-12-23T13:05:20",
+      "new_listings": [],
       "all_listings": [
         {
           "id": "vR6uayZHfFs",
@@ -471,7 +462,7 @@
       "url": "https://www.realtokyoestate.co.jp/estate_search.php?mode=key&type%5B%5D=2&building_area_from=50",
       "extract": "rte",
       "status": "unchanged",
-      "checked_at": "2026-12-22T13:54:48",
+      "checked_at": "2026-12-23T13:05:20",
       "new_listings": [],
       "all_listings": [
         {
@@ -594,7 +585,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sa_yokohama/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-22T13:54:48",
+      "checked_at": "2026-12-23T13:05:20",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -605,7 +596,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-22T13:54:48",
+      "checked_at": "2026-12-23T13:05:20",
       "new_listings": [],
       "all_listings": [
         {
