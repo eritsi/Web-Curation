@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:05:20",
+  "generated_at": "2026-12-24T13:12:46",
   "sites": [
     {
       "name": "Global Base (Renocolle)",
@@ -7,7 +7,7 @@
       "url": "https://www.globalbase.jp/renocolle/obje/tab.php?tg2=other&madori=&moyori=&price_low=&price_high=9000&senyu_area_low=50&senyu_area_high=80",
       "extract": "globalbase",
       "status": "unchanged",
-      "checked_at": "2026-12-23T13:05:20",
+      "checked_at": "2026-12-24T13:12:46",
       "new_listings": [],
       "all_listings": [
         {
@@ -349,21 +349,106 @@
       "description": "自社リノベ済みマンション（東京・神奈川・〜9000万・50㎡以上）",
       "url": "https://www.meiwajisyo.co.jp/chukai/buy/sch/renovation_list.php",
       "extract": "meiwa",
-      "status": "unchanged",
-      "checked_at": "2026-12-23T13:05:20",
-      "new_listings": [],
-      "all_listings": [],
-      "ids": []
+      "status": "changed",
+      "checked_at": "2026-12-24T13:12:46",
+      "new_listings": [
+        {
+          "id": "K251215-01",
+          "url": "https://www.meiwajisyo.co.jp/chukai/buy/sch/renovation_detail.php?division=006&k_number=K251215-01",
+          "name": "溝の口パーク・ホームズ",
+          "price": "7,980万円",
+          "area": "97.4㎡",
+          "madori": "4LDK+WIC",
+          "traffic": "東急田園都市線「溝の口」駅徒歩7分",
+          "location": ""
+        }
+      ],
+      "all_listings": [
+        {
+          "id": "K251215-01",
+          "url": "https://www.meiwajisyo.co.jp/chukai/buy/sch/renovation_detail.php?division=006&k_number=K251215-01",
+          "name": "溝の口パーク・ホームズ",
+          "price": "7,980万円",
+          "area": "97.4㎡",
+          "madori": "4LDK+WIC",
+          "traffic": "東急田園都市線「溝の口」駅徒歩7分",
+          "location": ""
+        }
+      ],
+      "ids": [
+        "K251215-01"
+      ]
     },
     {
       "name": "cowcamo 東京・神奈川 中古マンション",
       "description": "リノベ中古マンション（東京・神奈川・〜9000万・50㎡以上）",
       "url": "https://cowcamo.jp/update",
       "extract": "cowcamo",
-      "status": "unchanged",
-      "checked_at": "2026-12-23T13:05:20",
-      "new_listings": [],
+      "status": "changed",
+      "checked_at": "2026-12-24T13:12:46",
+      "new_listings": [
+        {
+          "id": "Fn8BlGLOsvE",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA/%E5%B1%8B%E6%A0%B9%E8%A3%8F%E3%81%AE%E9%AD%94%E6%B3%95%E4%BD%BF%E3%81%84",
+          "name": "屋根裏の魔法使い",
+          "price": "6,298万円",
+          "area": "64.10㎡",
+          "madori": "3SLDK",
+          "traffic": "芦花公園駅徒歩7分",
+          "location": "世田谷区南烏山"
+        },
+        {
+          "id": "3unNWHFo5V0",
+          "url": "https://cowcamo.jp/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C/%E6%A8%AA%E6%B5%9C%E5%B8%82%E9%B6%B4%E8%A6%8B%E5%8C%BA/%E3%81%8A%E3%81%BE%E3%81%91%E3%81%8C%E4%B8%BB%E5%BD%B9%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E6%97%A5",
+          "name": "おまけが主役になった日",
+          "price": "4,980万円",
+          "area": "88.43㎡",
+          "madori": "4LDK",
+          "traffic": "安善駅徒歩11分",
+          "location": "横浜市鶴見区朝日町"
+        },
+        {
+          "id": "LF9TvgE8AIU",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E7%B7%B4%E9%A6%AC%E5%8C%BA/%E5%BA%AD%E3%81%AE%E3%81%BB%E3%81%86%E3%81%8C%E5%BA%83%E3%81%84%E3%82%93%E3%81%A7%E3%81%99",
+          "name": "庭のほうが広いんです",
+          "price": "5,198万円",
+          "area": "75.71㎡",
+          "madori": "3LDK",
+          "traffic": "富士見台駅徒歩10分",
+          "location": "練馬区富士見台"
+        }
+      ],
       "all_listings": [
+        {
+          "id": "Fn8BlGLOsvE",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA/%E5%B1%8B%E6%A0%B9%E8%A3%8F%E3%81%AE%E9%AD%94%E6%B3%95%E4%BD%BF%E3%81%84",
+          "name": "屋根裏の魔法使い",
+          "price": "6,298万円",
+          "area": "64.10㎡",
+          "madori": "3SLDK",
+          "traffic": "芦花公園駅徒歩7分",
+          "location": "世田谷区南烏山"
+        },
+        {
+          "id": "3unNWHFo5V0",
+          "url": "https://cowcamo.jp/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C/%E6%A8%AA%E6%B5%9C%E5%B8%82%E9%B6%B4%E8%A6%8B%E5%8C%BA/%E3%81%8A%E3%81%BE%E3%81%91%E3%81%8C%E4%B8%BB%E5%BD%B9%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E6%97%A5",
+          "name": "おまけが主役になった日",
+          "price": "4,980万円",
+          "area": "88.43㎡",
+          "madori": "4LDK",
+          "traffic": "安善駅徒歩11分",
+          "location": "横浜市鶴見区朝日町"
+        },
+        {
+          "id": "LF9TvgE8AIU",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E7%B7%B4%E9%A6%AC%E5%8C%BA/%E5%BA%AD%E3%81%AE%E3%81%BB%E3%81%86%E3%81%8C%E5%BA%83%E3%81%84%E3%82%93%E3%81%A7%E3%81%99",
+          "name": "庭のほうが広いんです",
+          "price": "5,198万円",
+          "area": "75.71㎡",
+          "madori": "3LDK",
+          "traffic": "富士見台駅徒歩10分",
+          "location": "練馬区富士見台"
+        },
         {
           "id": "vR6uayZHfFs",
           "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E6%96%B0%E5%AE%BF%E5%8C%BA/%E3%81%84%E3%81%A1%E3%81%B0%E3%82%93%E4%B8%8A%E3%81%AE%E8%87%AA%E7%94%B1",
@@ -446,6 +531,9 @@
         }
       ],
       "ids": [
+        "Fn8BlGLOsvE",
+        "3unNWHFo5V0",
+        "LF9TvgE8AIU",
         "vR6uayZHfFs",
         "s3NoLgyVOrI",
         "kgE90a0RYZQ",
@@ -462,7 +550,7 @@
       "url": "https://www.realtokyoestate.co.jp/estate_search.php?mode=key&type%5B%5D=2&building_area_from=50",
       "extract": "rte",
       "status": "unchanged",
-      "checked_at": "2026-12-23T13:05:20",
+      "checked_at": "2026-12-24T13:12:46",
       "new_listings": [],
       "all_listings": [
         {
@@ -585,7 +673,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sa_yokohama/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-23T13:05:20",
+      "checked_at": "2026-12-24T13:12:46",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -596,7 +684,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-23T13:05:20",
+      "checked_at": "2026-12-24T13:12:46",
       "new_listings": [],
       "all_listings": [
         {
