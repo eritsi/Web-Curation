@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:12:46",
+  "generated_at": "2026-12-25T12:55:12",
   "sites": [
     {
       "name": "Global Base (Renocolle)",
@@ -7,7 +7,7 @@
       "url": "https://www.globalbase.jp/renocolle/obje/tab.php?tg2=other&madori=&moyori=&price_low=&price_high=9000&senyu_area_low=50&senyu_area_high=80",
       "extract": "globalbase",
       "status": "unchanged",
-      "checked_at": "2026-12-24T13:12:46",
+      "checked_at": "2026-12-25T12:55:12",
       "new_listings": [],
       "all_listings": [
         {
@@ -231,16 +231,6 @@
           "location": "東京都練馬区立野町7-12"
         },
         {
-          "id": "5488",
-          "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5488",
-          "name": "プラハ東京八丁堀",
-          "price": "8,490万円",
-          "area": "56.12㎡",
-          "madori": "3LDK+SIC",
-          "traffic": "東京メトロ日比谷線・JR京葉線『八丁堀』駅徒歩3分",
-          "location": "東京都中央区入船1-8-7"
-        },
-        {
           "id": "5571",
           "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5571",
           "name": "日商岩井府中マンション",
@@ -334,7 +324,6 @@
         "5426",
         "5583",
         "5518",
-        "5488",
         "5571",
         "5576",
         "5427",
@@ -349,24 +338,13 @@
       "description": "自社リノベ済みマンション（東京・神奈川・〜9000万・50㎡以上）",
       "url": "https://www.meiwajisyo.co.jp/chukai/buy/sch/renovation_list.php",
       "extract": "meiwa",
-      "status": "changed",
-      "checked_at": "2026-12-24T13:12:46",
-      "new_listings": [
-        {
-          "id": "K251215-01",
-          "url": "https://www.meiwajisyo.co.jp/chukai/buy/sch/renovation_detail.php?division=006&k_number=K251215-01",
-          "name": "溝の口パーク・ホームズ",
-          "price": "7,980万円",
-          "area": "97.4㎡",
-          "madori": "4LDK+WIC",
-          "traffic": "東急田園都市線「溝の口」駅徒歩7分",
-          "location": ""
-        }
-      ],
+      "status": "unchanged",
+      "checked_at": "2026-12-25T12:55:12",
+      "new_listings": [],
       "all_listings": [
         {
           "id": "K251215-01",
-          "url": "https://www.meiwajisyo.co.jp/chukai/buy/sch/renovation_detail.php?division=006&k_number=K251215-01",
+          "url": "https://www.meiwajisyo.co.jp/chukai/buy/sch/renovation_detail.php?division=005&k_number=K251215-01",
           "name": "溝の口パーク・ホームズ",
           "price": "7,980万円",
           "area": "97.4㎡",
@@ -385,40 +363,50 @@
       "url": "https://cowcamo.jp/update",
       "extract": "cowcamo",
       "status": "changed",
-      "checked_at": "2026-12-24T13:12:46",
+      "checked_at": "2026-12-25T12:55:12",
       "new_listings": [
         {
-          "id": "Fn8BlGLOsvE",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA/%E5%B1%8B%E6%A0%B9%E8%A3%8F%E3%81%AE%E9%AD%94%E6%B3%95%E4%BD%BF%E3%81%84",
-          "name": "屋根裏の魔法使い",
-          "price": "6,298万円",
-          "area": "64.10㎡",
-          "madori": "3SLDK",
-          "traffic": "芦花公園駅徒歩7分",
-          "location": "世田谷区南烏山"
+          "id": "HiU1LZKKBAc",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E6%96%87%E4%BA%AC%E5%8C%BA/Violetinbetween",
+          "name": "Violet in Between",
+          "price": "8,290万円",
+          "area": "53.76㎡",
+          "madori": "1R",
+          "traffic": "千駄木駅徒歩3分",
+          "location": "文京区千駄木"
         },
         {
-          "id": "3unNWHFo5V0",
-          "url": "https://cowcamo.jp/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C/%E6%A8%AA%E6%B5%9C%E5%B8%82%E9%B6%B4%E8%A6%8B%E5%8C%BA/%E3%81%8A%E3%81%BE%E3%81%91%E3%81%8C%E4%B8%BB%E5%BD%B9%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E6%97%A5",
-          "name": "おまけが主役になった日",
-          "price": "4,980万円",
-          "area": "88.43㎡",
-          "madori": "4LDK",
-          "traffic": "安善駅徒歩11分",
-          "location": "横浜市鶴見区朝日町"
-        },
-        {
-          "id": "LF9TvgE8AIU",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E7%B7%B4%E9%A6%AC%E5%8C%BA/%E5%BA%AD%E3%81%AE%E3%81%BB%E3%81%86%E3%81%8C%E5%BA%83%E3%81%84%E3%82%93%E3%81%A7%E3%81%99",
-          "name": "庭のほうが広いんです",
-          "price": "5,198万円",
-          "area": "75.71㎡",
-          "madori": "3LDK",
-          "traffic": "富士見台駅徒歩10分",
-          "location": "練馬区富士見台"
+          "id": "7UQQHk2tNsM",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA/%E4%BD%8F%E3%81%BF%E5%BF%83%E5%9C%B0%E3%81%84%E3%81%84%E5%A1%A9%E6%A2%85",
+          "name": "住み心地いい塩梅",
+          "price": "5,990万円",
+          "area": "56.70㎡",
+          "madori": "2LDK",
+          "traffic": "奥沢駅徒歩12分",
+          "location": "世田谷区奥沢"
         }
       ],
       "all_listings": [
+        {
+          "id": "HiU1LZKKBAc",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E6%96%87%E4%BA%AC%E5%8C%BA/Violetinbetween",
+          "name": "Violet in Between",
+          "price": "8,290万円",
+          "area": "53.76㎡",
+          "madori": "1R",
+          "traffic": "千駄木駅徒歩3分",
+          "location": "文京区千駄木"
+        },
+        {
+          "id": "7UQQHk2tNsM",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA/%E4%BD%8F%E3%81%BF%E5%BF%83%E5%9C%B0%E3%81%84%E3%81%84%E5%A1%A9%E6%A2%85",
+          "name": "住み心地いい塩梅",
+          "price": "5,990万円",
+          "area": "56.70㎡",
+          "madori": "2LDK",
+          "traffic": "奥沢駅徒歩12分",
+          "location": "世田谷区奥沢"
+        },
         {
           "id": "Fn8BlGLOsvE",
           "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA/%E5%B1%8B%E6%A0%B9%E8%A3%8F%E3%81%AE%E9%AD%94%E6%B3%95%E4%BD%BF%E3%81%84",
@@ -518,19 +506,11 @@
           "madori": "2LDK",
           "traffic": "吉祥寺駅徒歩5分",
           "location": "武蔵野市吉祥寺本町"
-        },
-        {
-          "id": "GDcPnDdWdrs",
-          "url": "https://cowcamo.jp/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C/%E6%A8%AA%E6%B5%9C%E5%B8%82%E6%B8%AF%E5%8C%97%E5%8C%BA/%E6%9C%AA%E6%94%B9%E8%A3%85%E8%B2%A9%E5%A3%B2in%E8%8F%8A%E5%90%8D",
-          "name": "未改装販売 in 菊名",
-          "price": "8,990万円(改装前価格)",
-          "area": "142.25㎡",
-          "madori": "3LDK",
-          "traffic": "菊名駅徒歩4分",
-          "location": "横浜市港北区大豆戸町"
         }
       ],
       "ids": [
+        "HiU1LZKKBAc",
+        "7UQQHk2tNsM",
         "Fn8BlGLOsvE",
         "3unNWHFo5V0",
         "LF9TvgE8AIU",
@@ -540,8 +520,7 @@
         "S2d7pp2zbsg",
         "gMt5ZEdikzg",
         "lRoYUglWStM",
-        "ppbh0DoEcyo",
-        "GDcPnDdWdrs"
+        "ppbh0DoEcyo"
       ]
     },
     {
@@ -550,7 +529,7 @@
       "url": "https://www.realtokyoestate.co.jp/estate_search.php?mode=key&type%5B%5D=2&building_area_from=50",
       "extract": "rte",
       "status": "unchanged",
-      "checked_at": "2026-12-24T13:12:46",
+      "checked_at": "2026-12-25T12:55:12",
       "new_listings": [],
       "all_listings": [
         {
@@ -673,7 +652,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sa_yokohama/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-24T13:12:46",
+      "checked_at": "2026-12-25T12:55:12",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -684,7 +663,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-24T13:12:46",
+      "checked_at": "2026-12-25T12:55:12",
       "new_listings": [],
       "all_listings": [
         {
