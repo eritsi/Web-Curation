@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:55:12",
+  "generated_at": "2026-12-26T12:53:28",
   "sites": [
     {
       "name": "Global Base (Renocolle)",
@@ -7,7 +7,7 @@
       "url": "https://www.globalbase.jp/renocolle/obje/tab.php?tg2=other&madori=&moyori=&price_low=&price_high=9000&senyu_area_low=50&senyu_area_high=80",
       "extract": "globalbase",
       "status": "unchanged",
-      "checked_at": "2026-12-25T12:55:12",
+      "checked_at": "2026-12-26T12:53:28",
       "new_listings": [],
       "all_listings": [
         {
@@ -339,7 +339,7 @@
       "url": "https://www.meiwajisyo.co.jp/chukai/buy/sch/renovation_list.php",
       "extract": "meiwa",
       "status": "unchanged",
-      "checked_at": "2026-12-25T12:55:12",
+      "checked_at": "2026-12-26T12:53:28",
       "new_listings": [],
       "all_listings": [
         {
@@ -363,30 +363,50 @@
       "url": "https://cowcamo.jp/update",
       "extract": "cowcamo",
       "status": "changed",
-      "checked_at": "2026-12-25T12:55:12",
+      "checked_at": "2026-12-26T12:53:28",
       "new_listings": [
         {
-          "id": "HiU1LZKKBAc",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E6%96%87%E4%BA%AC%E5%8C%BA/Violetinbetween",
-          "name": "Violet in Between",
-          "price": "8,290万円",
-          "area": "53.76㎡",
-          "madori": "1R",
-          "traffic": "千駄木駅徒歩3分",
-          "location": "文京区千駄木"
+          "id": "QBSUaV88QUc",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E7%B7%B4%E9%A6%AC%E5%8C%BA/%E6%9A%AE%E3%82%89%E3%81%97%E3%81%AB%E3%82%AE%E3%82%A2%E3%82%92%E5%85%A5%E3%82%8C%E3%81%A6",
+          "name": "暮らしにギアを入れて",
+          "price": "4,498万円",
+          "area": "77.81㎡",
+          "madori": "3LDK",
+          "traffic": "大泉学園駅バス13分徒歩1分",
+          "location": "練馬区大泉学園町"
         },
         {
-          "id": "7UQQHk2tNsM",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA/%E4%BD%8F%E3%81%BF%E5%BF%83%E5%9C%B0%E3%81%84%E3%81%84%E5%A1%A9%E6%A2%85",
-          "name": "住み心地いい塩梅",
-          "price": "5,990万円",
-          "area": "56.70㎡",
-          "madori": "2LDK",
-          "traffic": "奥沢駅徒歩12分",
-          "location": "世田谷区奥沢"
+          "id": "wG8BsjrXCN0",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E7%9B%AE%E9%BB%92%E5%8C%BA/%E6%9C%AA%E6%94%B9%E8%A3%85%E8%B2%A9%E5%A3%B2in%E4%B8%AD%E7%9B%AE%E9%BB%92pt2",
+          "name": "未改装販売 in 中目黒 pt.2",
+          "price": "6,900万円(改装前価格)",
+          "area": "66.52㎡",
+          "madori": "3DK",
+          "traffic": "中目黒駅徒歩10分",
+          "location": "目黒区中目黒"
         }
       ],
       "all_listings": [
+        {
+          "id": "QBSUaV88QUc",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E7%B7%B4%E9%A6%AC%E5%8C%BA/%E6%9A%AE%E3%82%89%E3%81%97%E3%81%AB%E3%82%AE%E3%82%A2%E3%82%92%E5%85%A5%E3%82%8C%E3%81%A6",
+          "name": "暮らしにギアを入れて",
+          "price": "4,498万円",
+          "area": "77.81㎡",
+          "madori": "3LDK",
+          "traffic": "大泉学園駅バス13分徒歩1分",
+          "location": "練馬区大泉学園町"
+        },
+        {
+          "id": "wG8BsjrXCN0",
+          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E7%9B%AE%E9%BB%92%E5%8C%BA/%E6%9C%AA%E6%94%B9%E8%A3%85%E8%B2%A9%E5%A3%B2in%E4%B8%AD%E7%9B%AE%E9%BB%92pt2",
+          "name": "未改装販売 in 中目黒 pt.2",
+          "price": "6,900万円(改装前価格)",
+          "area": "66.52㎡",
+          "madori": "3DK",
+          "traffic": "中目黒駅徒歩10分",
+          "location": "目黒区中目黒"
+        },
         {
           "id": "HiU1LZKKBAc",
           "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E6%96%87%E4%BA%AC%E5%8C%BA/Violetinbetween",
@@ -476,39 +496,11 @@
           "madori": "1LDK",
           "traffic": "葛西駅徒歩9分",
           "location": "江戸川区中葛西"
-        },
-        {
-          "id": "gMt5ZEdikzg",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA/%E6%A0%84%E5%85%89%E3%81%AF%E7%B5%82%E3%82%8F%E3%82%89%E3%81%AA%E3%81%84",
-          "name": "栄光は終わらない",
-          "price": "6,980万円",
-          "area": "54.02㎡",
-          "madori": "2LDK",
-          "traffic": "代田橋駅徒歩3分",
-          "location": "世田谷区大原"
-        },
-        {
-          "id": "lRoYUglWStM",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E5%A4%A7%E7%94%B0%E5%8C%BA/%E8%A7%92%E3%81%8C%E3%81%A8%E3%82%8C%E3%82%8B%E3%82%8F%E3%81%8C%E5%AE%B6",
-          "name": "角がとれるわが家",
-          "price": "4,980万円",
-          "area": "57.06㎡",
-          "madori": "2LDK",
-          "traffic": "大森町駅徒歩7分",
-          "location": "大田区大森西"
-        },
-        {
-          "id": "ppbh0DoEcyo",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E6%AD%A6%E8%94%B5%E9%87%8E%E5%B8%82/%E7%AD%94%E3%81%88%E3%81%AF%E7%A9%BA%E3%81%AB%E3%81%82%E3%82%8B",
-          "name": "答えは空にある",
-          "price": "5,298万円",
-          "area": "50.78㎡",
-          "madori": "2LDK",
-          "traffic": "吉祥寺駅徒歩5分",
-          "location": "武蔵野市吉祥寺本町"
         }
       ],
       "ids": [
+        "QBSUaV88QUc",
+        "wG8BsjrXCN0",
         "HiU1LZKKBAc",
         "7UQQHk2tNsM",
         "Fn8BlGLOsvE",
@@ -517,10 +509,7 @@
         "vR6uayZHfFs",
         "s3NoLgyVOrI",
         "kgE90a0RYZQ",
-        "S2d7pp2zbsg",
-        "gMt5ZEdikzg",
-        "lRoYUglWStM",
-        "ppbh0DoEcyo"
+        "S2d7pp2zbsg"
       ]
     },
     {
@@ -528,10 +517,31 @@
       "description": "東京・神奈川 売買物件（〜9000万・50㎡以上）",
       "url": "https://www.realtokyoestate.co.jp/estate_search.php?mode=key&type%5B%5D=2&building_area_from=50",
       "extract": "rte",
-      "status": "unchanged",
-      "checked_at": "2026-12-25T12:55:12",
-      "new_listings": [],
+      "status": "changed",
+      "checked_at": "2026-12-26T12:53:28",
+      "new_listings": [
+        {
+          "id": "28327",
+          "url": "https://www.realtokyoestate.co.jp/estate.php?n=28327",
+          "name": "暮らしに解けこむリバーサイド",
+          "price": "3,080万円",
+          "area": "61.92㎡",
+          "madori": "",
+          "traffic": "京王線「中河原」駅 徒歩8分",
+          "location": "府中市住吉町"
+        }
+      ],
       "all_listings": [
+        {
+          "id": "28327",
+          "url": "https://www.realtokyoestate.co.jp/estate.php?n=28327",
+          "name": "暮らしに解けこむリバーサイド",
+          "price": "3,080万円",
+          "area": "61.92㎡",
+          "madori": "",
+          "traffic": "京王線「中河原」駅 徒歩8分",
+          "location": "府中市住吉町"
+        },
         {
           "id": "28274",
           "url": "https://www.realtokyoestate.co.jp/estate.php?n=28274",
@@ -611,29 +621,10 @@
           "madori": "",
           "traffic": "中央線「三鷹」駅 バス10分 「野崎」バス停 徒歩2分",
           "location": "三鷹市野崎"
-        },
-        {
-          "id": "26511",
-          "url": "https://www.realtokyoestate.co.jp/estate.php?n=26511",
-          "name": "小庭とつながる世界",
-          "price": "4,750万円",
-          "area": "65.63㎡",
-          "madori": "",
-          "traffic": "東急田園都市線「梶が谷」駅 徒歩6分",
-          "location": "川崎市高津区下作延"
-        },
-        {
-          "id": "27935",
-          "url": "https://www.realtokyoestate.co.jp/estate.php?n=27935",
-          "name": "変容する暮らし",
-          "price": "5,780万円",
-          "area": "55.89㎡",
-          "madori": "",
-          "traffic": "東西線「早稲田」駅 徒歩3分",
-          "location": "新宿区喜久井町"
         }
       ],
       "ids": [
+        "28327",
         "28274",
         "27269",
         "28189",
@@ -641,9 +632,7 @@
         "27308",
         "28182",
         "28063",
-        "28006",
-        "26511",
-        "27935"
+        "28006"
       ]
     },
     {
@@ -652,7 +641,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sa_yokohama/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-25T12:55:12",
+      "checked_at": "2026-12-26T12:53:28",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -663,7 +652,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-25T12:55:12",
+      "checked_at": "2026-12-26T12:53:28",
       "new_listings": [],
       "all_listings": [
         {
