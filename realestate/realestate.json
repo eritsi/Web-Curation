@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:53:28",
+  "generated_at": "2026-12-27T12:32:34",
   "sites": [
     {
       "name": "Global Base (Renocolle)",
@@ -7,7 +7,7 @@
       "url": "https://www.globalbase.jp/renocolle/obje/tab.php?tg2=other&madori=&moyori=&price_low=&price_high=9000&senyu_area_low=50&senyu_area_high=80",
       "extract": "globalbase",
       "status": "unchanged",
-      "checked_at": "2026-12-26T12:53:28",
+      "checked_at": "2026-12-27T12:32:34",
       "new_listings": [],
       "all_listings": [
         {
@@ -339,7 +339,7 @@
       "url": "https://www.meiwajisyo.co.jp/chukai/buy/sch/renovation_list.php",
       "extract": "meiwa",
       "status": "unchanged",
-      "checked_at": "2026-12-26T12:53:28",
+      "checked_at": "2026-12-27T12:32:34",
       "new_listings": [],
       "all_listings": [
         {
@@ -362,30 +362,9 @@
       "description": "リノベ中古マンション（東京・神奈川・〜9000万・50㎡以上）",
       "url": "https://cowcamo.jp/update",
       "extract": "cowcamo",
-      "status": "changed",
-      "checked_at": "2026-12-26T12:53:28",
-      "new_listings": [
-        {
-          "id": "QBSUaV88QUc",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E7%B7%B4%E9%A6%AC%E5%8C%BA/%E6%9A%AE%E3%82%89%E3%81%97%E3%81%AB%E3%82%AE%E3%82%A2%E3%82%92%E5%85%A5%E3%82%8C%E3%81%A6",
-          "name": "暮らしにギアを入れて",
-          "price": "4,498万円",
-          "area": "77.81㎡",
-          "madori": "3LDK",
-          "traffic": "大泉学園駅バス13分徒歩1分",
-          "location": "練馬区大泉学園町"
-        },
-        {
-          "id": "wG8BsjrXCN0",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E7%9B%AE%E9%BB%92%E5%8C%BA/%E6%9C%AA%E6%94%B9%E8%A3%85%E8%B2%A9%E5%A3%B2in%E4%B8%AD%E7%9B%AE%E9%BB%92pt2",
-          "name": "未改装販売 in 中目黒 pt.2",
-          "price": "6,900万円(改装前価格)",
-          "area": "66.52㎡",
-          "madori": "3DK",
-          "traffic": "中目黒駅徒歩10分",
-          "location": "目黒区中目黒"
-        }
-      ],
+      "status": "unchanged",
+      "checked_at": "2026-12-27T12:32:34",
+      "new_listings": [],
       "all_listings": [
         {
           "id": "QBSUaV88QUc",
@@ -431,7 +410,7 @@
           "id": "Fn8BlGLOsvE",
           "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA/%E5%B1%8B%E6%A0%B9%E8%A3%8F%E3%81%AE%E9%AD%94%E6%B3%95%E4%BD%BF%E3%81%84",
           "name": "屋根裏の魔法使い",
-          "price": "6,298万円",
+          "price": "5,998万円",
           "area": "64.10㎡",
           "madori": "3SLDK",
           "traffic": "芦花公園駅徒歩7分",
@@ -451,7 +430,7 @@
           "id": "LF9TvgE8AIU",
           "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E7%B7%B4%E9%A6%AC%E5%8C%BA/%E5%BA%AD%E3%81%AE%E3%81%BB%E3%81%86%E3%81%8C%E5%BA%83%E3%81%84%E3%82%93%E3%81%A7%E3%81%99",
           "name": "庭のほうが広いんです",
-          "price": "5,198万円",
+          "price": "4,980万円",
           "area": "75.71㎡",
           "madori": "3LDK",
           "traffic": "富士見台駅徒歩10分",
@@ -517,20 +496,9 @@
       "description": "東京・神奈川 売買物件（〜9000万・50㎡以上）",
       "url": "https://www.realtokyoestate.co.jp/estate_search.php?mode=key&type%5B%5D=2&building_area_from=50",
       "extract": "rte",
-      "status": "changed",
-      "checked_at": "2026-12-26T12:53:28",
-      "new_listings": [
-        {
-          "id": "28327",
-          "url": "https://www.realtokyoestate.co.jp/estate.php?n=28327",
-          "name": "暮らしに解けこむリバーサイド",
-          "price": "3,080万円",
-          "area": "61.92㎡",
-          "madori": "",
-          "traffic": "京王線「中河原」駅 徒歩8分",
-          "location": "府中市住吉町"
-        }
-      ],
+      "status": "unchanged",
+      "checked_at": "2026-12-27T12:32:34",
+      "new_listings": [],
       "all_listings": [
         {
           "id": "28327",
@@ -641,7 +609,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sa_yokohama/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-26T12:53:28",
+      "checked_at": "2026-12-27T12:32:34",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -652,7 +620,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-26T12:53:28",
+      "checked_at": "2026-12-27T12:32:34",
       "new_listings": [],
       "all_listings": [
         {
