@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:32:34",
+  "generated_at": "2026-12-28T12:57:11",
   "sites": [
     {
       "name": "Global Base (Renocolle)",
@@ -7,7 +7,7 @@
       "url": "https://www.globalbase.jp/renocolle/obje/tab.php?tg2=other&madori=&moyori=&price_low=&price_high=9000&senyu_area_low=50&senyu_area_high=80",
       "extract": "globalbase",
       "status": "unchanged",
-      "checked_at": "2026-12-27T12:32:34",
+      "checked_at": "2026-12-28T12:57:11",
       "new_listings": [],
       "all_listings": [
         {
@@ -24,7 +24,7 @@
           "id": "5562",
           "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5562",
           "name": "アルファホームズ西巣鴨",
-          "price": "6,490万円価格改定",
+          "price": "6,490万円",
           "area": "55.68㎡",
           "madori": "2LDK",
           "traffic": "都営三田線『西巣鴨』駅徒歩6分",
@@ -54,7 +54,7 @@
           "id": "5574",
           "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5574",
           "name": "エンゼルハイム竹の塚駅前",
-          "price": "4,290万円価格改定",
+          "price": "4,290万円",
           "area": "56.22㎡",
           "madori": "3LDK+SIC",
           "traffic": "東京スカイツリーライン『竹ノ塚』駅徒歩5分",
@@ -64,7 +64,7 @@
           "id": "5606",
           "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5606",
           "name": "エヴァーグリーン立石",
-          "price": "4,190万円価格改定",
+          "price": "4,190万円",
           "area": "55.78㎡",
           "madori": "3LDK",
           "traffic": "京成押上線『京成立石』駅徒歩6分",
@@ -144,7 +144,7 @@
           "id": "5509",
           "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5509",
           "name": "ライオンズステージ下高井戸",
-          "price": "8,490万円価格改定",
+          "price": "8,490万円",
           "area": "75.52㎡",
           "madori": "3LDK+2WIC",
           "traffic": "京王線『上北沢』駅徒歩8分",
@@ -174,7 +174,7 @@
           "id": "5439",
           "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5439",
           "name": "パークハイム桜新町",
-          "price": "5,290万円価格改定",
+          "price": "5,290万円",
           "area": "54.08㎡",
           "madori": "2LDK+WIC",
           "traffic": "東急田園都市線『桜新町』駅徒歩12分",
@@ -214,7 +214,7 @@
           "id": "5583",
           "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5583",
           "name": "アルス東陽町",
-          "price": "8,590万円価格改定",
+          "price": "8,590万円",
           "area": "57.02㎡",
           "madori": "2LDK+TR",
           "traffic": "東京メトロ東西線『東陽町』駅徒歩6分",
@@ -224,7 +224,7 @@
           "id": "5518",
           "url": "https://www.globalbase.jp/renocolle/obje/detail.php?pid=5518",
           "name": "クリオ吉祥寺弐番館",
-          "price": "6,990万円価格改定",
+          "price": "6,990万円",
           "area": "66.27㎡",
           "madori": "3LDK+WIC",
           "traffic": "JR中央線・JR中央総武線・京王井の頭『吉祥寺』駅徒歩19分",
@@ -339,7 +339,7 @@
       "url": "https://www.meiwajisyo.co.jp/chukai/buy/sch/renovation_list.php",
       "extract": "meiwa",
       "status": "unchanged",
-      "checked_at": "2026-12-27T12:32:34",
+      "checked_at": "2026-12-28T12:57:11",
       "new_listings": [],
       "all_listings": [
         {
@@ -362,10 +362,31 @@
       "description": "リノベ中古マンション（東京・神奈川・〜9000万・50㎡以上）",
       "url": "https://cowcamo.jp/update",
       "extract": "cowcamo",
-      "status": "unchanged",
-      "checked_at": "2026-12-27T12:32:34",
-      "new_listings": [],
+      "status": "changed",
+      "checked_at": "2026-12-28T12:57:11",
+      "new_listings": [
+        {
+          "id": "B6qkoneA1kQ",
+          "url": "https://cowcamo.jp/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C/%E5%B7%9D%E5%B4%8E%E5%B8%82%E5%AE%AE%E5%89%8D%E5%8C%BA/%E3%81%9F%E3%81%A0%E3%81%84%E3%81%BE%E9%95%B7%E5%B1%85%E4%B8%AD",
+          "name": "ただいま長居中",
+          "price": "7,148万円",
+          "area": "96.69㎡",
+          "madori": "3SLDK",
+          "traffic": "宮崎台駅徒歩7分",
+          "location": "川崎市宮前区宮崎"
+        }
+      ],
       "all_listings": [
+        {
+          "id": "B6qkoneA1kQ",
+          "url": "https://cowcamo.jp/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C/%E5%B7%9D%E5%B4%8E%E5%B8%82%E5%AE%AE%E5%89%8D%E5%8C%BA/%E3%81%9F%E3%81%A0%E3%81%84%E3%81%BE%E9%95%B7%E5%B1%85%E4%B8%AD",
+          "name": "ただいま長居中",
+          "price": "7,148万円",
+          "area": "96.69㎡",
+          "madori": "3SLDK",
+          "traffic": "宮崎台駅徒歩7分",
+          "location": "川崎市宮前区宮崎"
+        },
         {
           "id": "QBSUaV88QUc",
           "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E7%B7%B4%E9%A6%AC%E5%8C%BA/%E6%9A%AE%E3%82%89%E3%81%97%E3%81%AB%E3%82%AE%E3%82%A2%E3%82%92%E5%85%A5%E3%82%8C%E3%81%A6",
@@ -478,6 +499,7 @@
         }
       ],
       "ids": [
+        "B6qkoneA1kQ",
         "QBSUaV88QUc",
         "wG8BsjrXCN0",
         "HiU1LZKKBAc",
@@ -496,10 +518,31 @@
       "description": "東京・神奈川 売買物件（〜9000万・50㎡以上）",
       "url": "https://www.realtokyoestate.co.jp/estate_search.php?mode=key&type%5B%5D=2&building_area_from=50",
       "extract": "rte",
-      "status": "unchanged",
-      "checked_at": "2026-12-27T12:32:34",
-      "new_listings": [],
+      "status": "changed",
+      "checked_at": "2026-12-28T12:57:11",
+      "new_listings": [
+        {
+          "id": "28333",
+          "url": "https://www.realtokyoestate.co.jp/estate.php?n=28333",
+          "name": "こちら荒木町武骨基地",
+          "price": "3,980万円",
+          "area": "55.34㎡",
+          "madori": "",
+          "traffic": "丸ノ内線「四谷三丁目」駅 徒歩5分",
+          "location": "新宿区荒木町"
+        }
+      ],
       "all_listings": [
+        {
+          "id": "28333",
+          "url": "https://www.realtokyoestate.co.jp/estate.php?n=28333",
+          "name": "こちら荒木町武骨基地",
+          "price": "3,980万円",
+          "area": "55.34㎡",
+          "madori": "",
+          "traffic": "丸ノ内線「四谷三丁目」駅 徒歩5分",
+          "location": "新宿区荒木町"
+        },
         {
           "id": "28327",
           "url": "https://www.realtokyoestate.co.jp/estate.php?n=28327",
@@ -561,16 +604,6 @@
           "location": "江戸川区東葛西"
         },
         {
-          "id": "28182",
-          "url": "https://www.realtokyoestate.co.jp/estate.php?n=28182",
-          "name": "見渡したくなる飾り部屋",
-          "price": "3,680万円（税込）",
-          "area": "50.67㎡",
-          "madori": "",
-          "traffic": "西武新宿線「武蔵関」駅 徒歩10分",
-          "location": "練馬区関町南"
-        },
-        {
           "id": "28063",
           "url": "https://www.realtokyoestate.co.jp/estate.php?n=28063",
           "name": "駅を出たら、もうわが家",
@@ -592,13 +625,13 @@
         }
       ],
       "ids": [
+        "28333",
         "28327",
         "28274",
         "27269",
         "28189",
         "27674",
         "27308",
-        "28182",
         "28063",
         "28006"
       ]
@@ -609,7 +642,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sa_yokohama/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-27T12:32:34",
+      "checked_at": "2026-12-28T12:57:11",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -620,7 +653,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-27T12:32:34",
+      "checked_at": "2026-12-28T12:57:11",
       "new_listings": [],
       "all_listings": [
         {
