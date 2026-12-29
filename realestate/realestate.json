@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T12:57:11",
+  "generated_at": "2026-12-29T14:20:40",
   "sites": [
     {
       "name": "Global Base (Renocolle)",
@@ -7,7 +7,7 @@
       "url": "https://www.globalbase.jp/renocolle/obje/tab.php?tg2=other&madori=&moyori=&price_low=&price_high=9000&senyu_area_low=50&senyu_area_high=80",
       "extract": "globalbase",
       "status": "unchanged",
-      "checked_at": "2026-12-28T12:57:11",
+      "checked_at": "2026-12-29T14:20:40",
       "new_listings": [],
       "all_listings": [
         {
@@ -339,7 +339,7 @@
       "url": "https://www.meiwajisyo.co.jp/chukai/buy/sch/renovation_list.php",
       "extract": "meiwa",
       "status": "unchanged",
-      "checked_at": "2026-12-28T12:57:11",
+      "checked_at": "2026-12-29T14:20:40",
       "new_listings": [],
       "all_listings": [
         {
@@ -362,182 +362,26 @@
       "description": "リノベ中古マンション（東京・神奈川・〜9000万・50㎡以上）",
       "url": "https://cowcamo.jp/update",
       "extract": "cowcamo",
-      "status": "changed",
-      "checked_at": "2026-12-28T12:57:11",
-      "new_listings": [
-        {
-          "id": "B6qkoneA1kQ",
-          "url": "https://cowcamo.jp/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C/%E5%B7%9D%E5%B4%8E%E5%B8%82%E5%AE%AE%E5%89%8D%E5%8C%BA/%E3%81%9F%E3%81%A0%E3%81%84%E3%81%BE%E9%95%B7%E5%B1%85%E4%B8%AD",
-          "name": "ただいま長居中",
-          "price": "7,148万円",
-          "area": "96.69㎡",
-          "madori": "3SLDK",
-          "traffic": "宮崎台駅徒歩7分",
-          "location": "川崎市宮前区宮崎"
-        }
-      ],
-      "all_listings": [
-        {
-          "id": "B6qkoneA1kQ",
-          "url": "https://cowcamo.jp/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C/%E5%B7%9D%E5%B4%8E%E5%B8%82%E5%AE%AE%E5%89%8D%E5%8C%BA/%E3%81%9F%E3%81%A0%E3%81%84%E3%81%BE%E9%95%B7%E5%B1%85%E4%B8%AD",
-          "name": "ただいま長居中",
-          "price": "7,148万円",
-          "area": "96.69㎡",
-          "madori": "3SLDK",
-          "traffic": "宮崎台駅徒歩7分",
-          "location": "川崎市宮前区宮崎"
-        },
-        {
-          "id": "QBSUaV88QUc",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E7%B7%B4%E9%A6%AC%E5%8C%BA/%E6%9A%AE%E3%82%89%E3%81%97%E3%81%AB%E3%82%AE%E3%82%A2%E3%82%92%E5%85%A5%E3%82%8C%E3%81%A6",
-          "name": "暮らしにギアを入れて",
-          "price": "4,498万円",
-          "area": "77.81㎡",
-          "madori": "3LDK",
-          "traffic": "大泉学園駅バス13分徒歩1分",
-          "location": "練馬区大泉学園町"
-        },
-        {
-          "id": "wG8BsjrXCN0",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E7%9B%AE%E9%BB%92%E5%8C%BA/%E6%9C%AA%E6%94%B9%E8%A3%85%E8%B2%A9%E5%A3%B2in%E4%B8%AD%E7%9B%AE%E9%BB%92pt2",
-          "name": "未改装販売 in 中目黒 pt.2",
-          "price": "6,900万円(改装前価格)",
-          "area": "66.52㎡",
-          "madori": "3DK",
-          "traffic": "中目黒駅徒歩10分",
-          "location": "目黒区中目黒"
-        },
-        {
-          "id": "HiU1LZKKBAc",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E6%96%87%E4%BA%AC%E5%8C%BA/Violetinbetween",
-          "name": "Violet in Between",
-          "price": "8,290万円",
-          "area": "53.76㎡",
-          "madori": "1R",
-          "traffic": "千駄木駅徒歩3分",
-          "location": "文京区千駄木"
-        },
-        {
-          "id": "7UQQHk2tNsM",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA/%E4%BD%8F%E3%81%BF%E5%BF%83%E5%9C%B0%E3%81%84%E3%81%84%E5%A1%A9%E6%A2%85",
-          "name": "住み心地いい塩梅",
-          "price": "5,990万円",
-          "area": "56.70㎡",
-          "madori": "2LDK",
-          "traffic": "奥沢駅徒歩12分",
-          "location": "世田谷区奥沢"
-        },
-        {
-          "id": "Fn8BlGLOsvE",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA/%E5%B1%8B%E6%A0%B9%E8%A3%8F%E3%81%AE%E9%AD%94%E6%B3%95%E4%BD%BF%E3%81%84",
-          "name": "屋根裏の魔法使い",
-          "price": "5,998万円",
-          "area": "64.10㎡",
-          "madori": "3SLDK",
-          "traffic": "芦花公園駅徒歩7分",
-          "location": "世田谷区南烏山"
-        },
-        {
-          "id": "3unNWHFo5V0",
-          "url": "https://cowcamo.jp/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C/%E6%A8%AA%E6%B5%9C%E5%B8%82%E9%B6%B4%E8%A6%8B%E5%8C%BA/%E3%81%8A%E3%81%BE%E3%81%91%E3%81%8C%E4%B8%BB%E5%BD%B9%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E6%97%A5",
-          "name": "おまけが主役になった日",
-          "price": "4,980万円",
-          "area": "88.43㎡",
-          "madori": "4LDK",
-          "traffic": "安善駅徒歩11分",
-          "location": "横浜市鶴見区朝日町"
-        },
-        {
-          "id": "LF9TvgE8AIU",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E7%B7%B4%E9%A6%AC%E5%8C%BA/%E5%BA%AD%E3%81%AE%E3%81%BB%E3%81%86%E3%81%8C%E5%BA%83%E3%81%84%E3%82%93%E3%81%A7%E3%81%99",
-          "name": "庭のほうが広いんです",
-          "price": "4,980万円",
-          "area": "75.71㎡",
-          "madori": "3LDK",
-          "traffic": "富士見台駅徒歩10分",
-          "location": "練馬区富士見台"
-        },
-        {
-          "id": "vR6uayZHfFs",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E6%96%B0%E5%AE%BF%E5%8C%BA/%E3%81%84%E3%81%A1%E3%81%B0%E3%82%93%E4%B8%8A%E3%81%AE%E8%87%AA%E7%94%B1",
-          "name": "いちばん上の自由",
-          "price": "4,980万円",
-          "area": "55.34㎡",
-          "madori": "1R",
-          "traffic": "曙橋駅徒歩4分",
-          "location": "新宿区荒木町"
-        },
-        {
-          "id": "s3NoLgyVOrI",
-          "url": "https://cowcamo.jp/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C/%E6%A8%AA%E6%B5%9C%E5%B8%82%E6%B8%AF%E5%8C%97%E5%8C%BA/%E5%9D%82%E3%81%AE%E4%B8%8A%E3%81%AE%E7%99%BD",
-          "name": "坂の上の白",
-          "price": "4,980万円",
-          "area": "71.48㎡",
-          "madori": "3LDK",
-          "traffic": "菊名駅徒歩8分",
-          "location": "横浜市港北区大豆戸町"
-        },
-        {
-          "id": "kgE90a0RYZQ",
-          "url": "https://cowcamo.jp/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C/%E6%A8%AA%E6%B5%9C%E5%B8%82%E6%B8%AF%E5%8C%97%E5%8C%BA/%E7%99%BD%E6%A5%BD%E6%97%A5%E5%92%8C",
-          "name": "白楽日和",
-          "price": "5,490万円",
-          "area": "69.05㎡",
-          "madori": "3LDK",
-          "traffic": "白楽駅徒歩5分",
-          "location": "横浜市港北区篠原台町"
-        },
-        {
-          "id": "S2d7pp2zbsg",
-          "url": "https://cowcamo.jp/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E6%B1%9F%E6%88%B8%E5%B7%9D%E5%8C%BA/%E5%86%85%E3%81%A8%E5%A4%96%E3%81%8C%E6%BA%B6%E3%81%91%E3%82%8B100%E3%8E%A1",
-          "name": "内と外が溶ける100㎡",
-          "price": "8,380万円",
-          "area": "100.73㎡",
-          "madori": "1LDK",
-          "traffic": "葛西駅徒歩9分",
-          "location": "江戸川区中葛西"
-        }
-      ],
-      "ids": [
-        "B6qkoneA1kQ",
-        "QBSUaV88QUc",
-        "wG8BsjrXCN0",
-        "HiU1LZKKBAc",
-        "7UQQHk2tNsM",
-        "Fn8BlGLOsvE",
-        "3unNWHFo5V0",
-        "LF9TvgE8AIU",
-        "vR6uayZHfFs",
-        "s3NoLgyVOrI",
-        "kgE90a0RYZQ",
-        "S2d7pp2zbsg"
-      ]
+      "status": "unchanged",
+      "checked_at": "2026-12-29T14:20:40",
+      "new_listings": [],
+      "all_listings": [],
+      "ids": []
     },
     {
       "name": "東京R不動産 売買物件",
       "description": "東京・神奈川 売買物件（〜9000万・50㎡以上）",
       "url": "https://www.realtokyoestate.co.jp/estate_search.php?mode=key&type%5B%5D=2&building_area_from=50",
       "extract": "rte",
-      "status": "changed",
-      "checked_at": "2026-12-28T12:57:11",
-      "new_listings": [
-        {
-          "id": "28333",
-          "url": "https://www.realtokyoestate.co.jp/estate.php?n=28333",
-          "name": "こちら荒木町武骨基地",
-          "price": "3,980万円",
-          "area": "55.34㎡",
-          "madori": "",
-          "traffic": "丸ノ内線「四谷三丁目」駅 徒歩5分",
-          "location": "新宿区荒木町"
-        }
-      ],
+      "status": "unchanged",
+      "checked_at": "2026-12-29T14:20:40",
+      "new_listings": [],
       "all_listings": [
         {
           "id": "28333",
           "url": "https://www.realtokyoestate.co.jp/estate.php?n=28333",
           "name": "こちら荒木町武骨基地",
-          "price": "3,980万円",
+          "price": "4,980万円",
           "area": "55.34㎡",
           "madori": "",
           "traffic": "丸ノ内線「四谷三丁目」駅 徒歩5分",
@@ -642,7 +486,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sa_yokohama/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-28T12:57:11",
+      "checked_at": "2026-12-29T14:20:40",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -653,7 +497,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-28T12:57:11",
+      "checked_at": "2026-12-29T14:20:40",
       "new_listings": [],
       "all_listings": [
         {
