@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:20:40",
+  "generated_at": "2026-12-30T13:14:08",
   "sites": [
     {
       "name": "Global Base (Renocolle)",
@@ -7,7 +7,7 @@
       "url": "https://www.globalbase.jp/renocolle/obje/tab.php?tg2=other&madori=&moyori=&price_low=&price_high=9000&senyu_area_low=50&senyu_area_high=80",
       "extract": "globalbase",
       "status": "unchanged",
-      "checked_at": "2026-12-29T14:20:40",
+      "checked_at": "2026-12-30T13:14:08",
       "new_listings": [],
       "all_listings": [
         {
@@ -339,7 +339,7 @@
       "url": "https://www.meiwajisyo.co.jp/chukai/buy/sch/renovation_list.php",
       "extract": "meiwa",
       "status": "unchanged",
-      "checked_at": "2026-12-29T14:20:40",
+      "checked_at": "2026-12-30T13:14:08",
       "new_listings": [],
       "all_listings": [
         {
@@ -363,7 +363,7 @@
       "url": "https://cowcamo.jp/update",
       "extract": "cowcamo",
       "status": "unchanged",
-      "checked_at": "2026-12-29T14:20:40",
+      "checked_at": "2026-12-30T13:14:08",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -373,10 +373,31 @@
       "description": "東京・神奈川 売買物件（〜9000万・50㎡以上）",
       "url": "https://www.realtokyoestate.co.jp/estate_search.php?mode=key&type%5B%5D=2&building_area_from=50",
       "extract": "rte",
-      "status": "unchanged",
-      "checked_at": "2026-12-29T14:20:40",
-      "new_listings": [],
+      "status": "changed",
+      "checked_at": "2026-12-30T13:14:08",
+      "new_listings": [
+        {
+          "id": "28316",
+          "url": "https://www.realtokyoestate.co.jp/estate.php?n=28316",
+          "name": "爽やかさに包まれて",
+          "price": "6,980万円",
+          "area": "62.72㎡",
+          "madori": "",
+          "traffic": "東急大井町線「尾山台」駅 徒歩13分",
+          "location": "世田谷区等々力"
+        }
+      ],
       "all_listings": [
+        {
+          "id": "28316",
+          "url": "https://www.realtokyoestate.co.jp/estate.php?n=28316",
+          "name": "爽やかさに包まれて",
+          "price": "6,980万円",
+          "area": "62.72㎡",
+          "madori": "",
+          "traffic": "東急大井町線「尾山台」駅 徒歩13分",
+          "location": "世田谷区等々力"
+        },
         {
           "id": "28333",
           "url": "https://www.realtokyoestate.co.jp/estate.php?n=28333",
@@ -469,6 +490,7 @@
         }
       ],
       "ids": [
+        "28316",
         "28333",
         "28327",
         "28274",
@@ -486,7 +508,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sa_yokohama/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-29T14:20:40",
+      "checked_at": "2026-12-30T13:14:08",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -497,7 +519,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-29T14:20:40",
+      "checked_at": "2026-12-30T13:14:08",
       "new_listings": [],
       "all_listings": [
         {
