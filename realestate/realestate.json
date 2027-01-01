@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:25:13",
+  "generated_at": "2027-01-01T13:42:22",
   "sites": [
     {
       "name": "Global Base (Renocolle)",
@@ -7,7 +7,7 @@
       "url": "https://www.globalbase.jp/renocolle/obje/tab.php?tg2=other&madori=&moyori=&price_low=&price_high=9000&senyu_area_low=50&senyu_area_high=80",
       "extract": "globalbase",
       "status": "unchanged",
-      "checked_at": "2026-12-31T13:25:13",
+      "checked_at": "2027-01-01T13:42:22",
       "new_listings": [],
       "all_listings": [
         {
@@ -339,7 +339,7 @@
       "url": "https://www.meiwajisyo.co.jp/chukai/buy/sch/renovation_list.php",
       "extract": "meiwa",
       "status": "unchanged",
-      "checked_at": "2026-12-31T13:25:13",
+      "checked_at": "2027-01-01T13:42:22",
       "new_listings": [],
       "all_listings": [
         {
@@ -363,7 +363,7 @@
       "url": "https://cowcamo.jp/update",
       "extract": "cowcamo",
       "status": "unchanged",
-      "checked_at": "2026-12-31T13:25:13",
+      "checked_at": "2027-01-01T13:42:22",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -374,20 +374,30 @@
       "url": "https://www.realtokyoestate.co.jp/estate_search.php?mode=key&type%5B%5D=2&building_area_from=50",
       "extract": "rte",
       "status": "changed",
-      "checked_at": "2026-12-31T13:25:13",
+      "checked_at": "2027-01-01T13:42:22",
       "new_listings": [
         {
-          "id": "28361",
-          "url": "https://www.realtokyoestate.co.jp/estate.php?n=28361",
-          "name": "のびのびチャーミングな戸建て",
-          "price": "6,980万円（税込）",
-          "area": "98.38㎡",
+          "id": "28185",
+          "url": "https://www.realtokyoestate.co.jp/estate.php?n=28185",
+          "name": "中庭と菜園を囲む、小さなビレッジ",
+          "price": "6,950万～8,480万円",
+          "area": "81.14㎡",
           "madori": "",
-          "traffic": "都営新宿線「東大島」駅 徒歩17分",
-          "location": "江東区東砂"
+          "traffic": "京王線「飛田給」駅 徒歩10分",
+          "location": "府中市押立町"
         }
       ],
       "all_listings": [
+        {
+          "id": "28185",
+          "url": "https://www.realtokyoestate.co.jp/estate.php?n=28185",
+          "name": "中庭と菜園を囲む、小さなビレッジ",
+          "price": "6,950万～8,480万円",
+          "area": "81.14㎡",
+          "madori": "",
+          "traffic": "京王線「飛田給」駅 徒歩10分",
+          "location": "府中市押立町"
+        },
         {
           "id": "28361",
           "url": "https://www.realtokyoestate.co.jp/estate.php?n=28361",
@@ -487,19 +497,10 @@
           "madori": "",
           "traffic": "東急田園都市線「池尻大橋」駅 徒歩1分",
           "location": "世田谷区池尻"
-        },
-        {
-          "id": "28006",
-          "url": "https://www.realtokyoestate.co.jp/estate.php?n=28006",
-          "name": "緑と光と風に包まれる",
-          "price": "8,390万円",
-          "area": "101.25㎡",
-          "madori": "",
-          "traffic": "中央線「三鷹」駅 バス10分 「野崎」バス停 徒歩2分",
-          "location": "三鷹市野崎"
         }
       ],
       "ids": [
+        "28185",
         "28361",
         "28316",
         "28333",
@@ -509,8 +510,7 @@
         "28189",
         "27674",
         "27308",
-        "28063",
-        "28006"
+        "28063"
       ]
     },
     {
@@ -519,7 +519,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sa_yokohama/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-31T13:25:13",
+      "checked_at": "2027-01-01T13:42:22",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -530,7 +530,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2026-12-31T13:25:13",
+      "checked_at": "2027-01-01T13:42:22",
       "new_listings": [],
       "all_listings": [
         {
