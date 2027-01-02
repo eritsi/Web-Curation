@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:42:22",
+  "generated_at": "2027-01-02T13:07:57",
   "sites": [
     {
       "name": "Global Base (Renocolle)",
@@ -7,7 +7,7 @@
       "url": "https://www.globalbase.jp/renocolle/obje/tab.php?tg2=other&madori=&moyori=&price_low=&price_high=9000&senyu_area_low=50&senyu_area_high=80",
       "extract": "globalbase",
       "status": "unchanged",
-      "checked_at": "2027-01-01T13:42:22",
+      "checked_at": "2027-01-02T13:07:57",
       "new_listings": [],
       "all_listings": [
         {
@@ -339,7 +339,7 @@
       "url": "https://www.meiwajisyo.co.jp/chukai/buy/sch/renovation_list.php",
       "extract": "meiwa",
       "status": "unchanged",
-      "checked_at": "2027-01-01T13:42:22",
+      "checked_at": "2027-01-02T13:07:57",
       "new_listings": [],
       "all_listings": [
         {
@@ -363,7 +363,7 @@
       "url": "https://cowcamo.jp/update",
       "extract": "cowcamo",
       "status": "unchanged",
-      "checked_at": "2027-01-01T13:42:22",
+      "checked_at": "2027-01-02T13:07:57",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -374,20 +374,30 @@
       "url": "https://www.realtokyoestate.co.jp/estate_search.php?mode=key&type%5B%5D=2&building_area_from=50",
       "extract": "rte",
       "status": "changed",
-      "checked_at": "2027-01-01T13:42:22",
+      "checked_at": "2027-01-02T13:07:57",
       "new_listings": [
         {
-          "id": "28185",
-          "url": "https://www.realtokyoestate.co.jp/estate.php?n=28185",
-          "name": "中庭と菜園を囲む、小さなビレッジ",
-          "price": "6,950万～8,480万円",
-          "area": "81.14㎡",
+          "id": "27558",
+          "url": "https://www.realtokyoestate.co.jp/estate.php?n=27558",
+          "name": "マキシマリストの回答",
+          "price": "4,480万円",
+          "area": "74.48㎡",
           "madori": "",
-          "traffic": "京王線「飛田給」駅 徒歩10分",
-          "location": "府中市押立町"
+          "traffic": "京王線「調布」駅 徒歩14分",
+          "location": "調布市富士見町"
         }
       ],
       "all_listings": [
+        {
+          "id": "27558",
+          "url": "https://www.realtokyoestate.co.jp/estate.php?n=27558",
+          "name": "マキシマリストの回答",
+          "price": "4,480万円",
+          "area": "74.48㎡",
+          "madori": "",
+          "traffic": "京王線「調布」駅 徒歩14分",
+          "location": "調布市富士見町"
+        },
         {
           "id": "28185",
           "url": "https://www.realtokyoestate.co.jp/estate.php?n=28185",
@@ -500,6 +510,7 @@
         }
       ],
       "ids": [
+        "27558",
         "28185",
         "28361",
         "28316",
@@ -519,7 +530,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sa_yokohama/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2027-01-01T13:42:22",
+      "checked_at": "2027-01-02T13:07:57",
       "new_listings": [],
       "all_listings": [],
       "ids": []
@@ -530,7 +541,7 @@
       "url": "https://suumo.jp/ms/chuko/kanagawa/sc_hadano/?et=5&cb=0.0&ct=9000.0&mb=50&mt=9999999&sort=8",
       "extract": "suumo",
       "status": "unchanged",
-      "checked_at": "2027-01-01T13:42:22",
+      "checked_at": "2027-01-02T13:07:57",
       "new_listings": [],
       "all_listings": [
         {
